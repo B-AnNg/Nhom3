@@ -1,0 +1,9 @@
+{
+  "model": "MobileNet tinh chỉnh",
+  "family": "deep_learning",
+  "criterion": "validation macro-F1 (test không dùng chọn model)",
+  "val_f1_macro": 0.9407898193760262,
+  "test_f1_macro": 0.9355850776903408,
+  "checkpoint": "models/mobilenet_refined.pt",
+  "data_signature_sha256": "c9ed5b938bd8d16ba90dc7922e35ddd39d1c96db06ad0353d294ad71ad20d07f"
+}

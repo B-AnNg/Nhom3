@@ -1,0 +1,132 @@
+# Dual-mode botanical editorial theme for FruitVeg ML
+# Supports both light and dark modes via Streamlit Settings
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["26px", "20px", "17px", "15px", "14px", "13px"]
+headingFontWeights = [600, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 600
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "3rem"
+
+[theme.light]
+primaryColor = "#1F6F50"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F7F6"
+codeBackgroundColor = "#F1F3F2"
+textColor = "#161B18"
+linkColor = "#1F6F50"
+borderColor = "#E2E6E3"
+codeTextColor = "#1F2924"
+greenColor = "#1F6F50"
+blueColor = "#3B6998"
+orangeColor = "#C26D27"
+yellowColor = "#B8860B"
+redColor = "#B83A3A"
+violetColor = "#6D5B8E"
+grayColor = "#647068"
+chartCategoricalColors = [
+    "#1F6F50",
+    "#4A6FA5",
+    "#C87D32",
+    "#7C6A96",
+    "#B84A4A",
+    "#2E8B8B",
+    "#6B7280",
+]
+chartSequentialColors = [
+    "#EEF6F2",
+    "#D4EAE0",
+    "#B4DAC8",
+    "#8EC5AC",
+    "#66AE8E",
+    "#429672",
+    "#2A7E5C",
+    "#1F6F50",
+    "#17553D",
+    "#103D2B",
+]
+dataframeBorderColor = "#E2E6E3"
+dataframeHeaderBackgroundColor = "#F3F5F4"
+dataframeHeaderTextColor = "#161B18"
+
+[theme.dark]
+primaryColor = "#2E8B63"
+backgroundColor = "#111412"
+secondaryBackgroundColor = "#191E1B"
+codeBackgroundColor = "#1E2521"
+textColor = "#F1F4F2"
+linkColor = "#6EE7B7"
+borderColor = "#2A322D"
+codeTextColor = "#D1DDD6"
+greenColor = "#34D399"
+blueColor = "#60A5FA"
+orangeColor = "#F59E0B"
+yellowColor = "#FBBF24"
+redColor = "#F87171"
+violetColor = "#A78BFA"
+grayColor = "#94A39B"
+chartCategoricalColors = [
+    "#34D399",
+    "#60A5FA",
+    "#F59E0B",
+    "#A78BFA",
+    "#F87171",
+    "#2DD4BF",
+    "#94A3B8",
+]
+chartSequentialColors = [
+    "#103D2B",
+    "#17553D",
+    "#1F6F50",
+    "#2A7E5C",
+    "#429672",
+    "#66AE8E",
+    "#8EC5AC",
+    "#B4DAC8",
+    "#D4EAE0",
+    "#EEF6F2",
+]
+dataframeBorderColor = "#2A322D"
+dataframeHeaderBackgroundColor = "#191E1B"
+dataframeHeaderTextColor = "#F1F4F2"
+
+[theme.sidebar]
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"
+
+[theme.light.sidebar]
+backgroundColor = "#F8F9F8"
+secondaryBackgroundColor = "#EEF1EF"
+codeBackgroundColor = "#E6EBE8"
+textColor = "#161B18"
+borderColor = "#E2E6E3"
+primaryColor = "#1F6F50"
+linkColor = "#1F6F50"
+dataframeBorderColor = "#E2E6E3"
+dataframeHeaderBackgroundColor = "#EEF1EF"
+dataframeHeaderTextColor = "#161B18"
+
+[theme.dark.sidebar]
+backgroundColor = "#0D100E"
+secondaryBackgroundColor = "#191E1B"
+codeBackgroundColor = "#222925"
+textColor = "#F1F4F2"
+borderColor = "#2A322D"
+primaryColor = "#2E8B63"
+linkColor = "#6EE7B7"
+dataframeBorderColor = "#2A322D"
+dataframeHeaderBackgroundColor = "#191E1B"
+dataframeHeaderTextColor = "#F1F4F2"
+

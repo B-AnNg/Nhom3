@@ -1,0 +1,9 @@
+{
+  "epochs": 4,
+  "fine_tune_epochs": 2,
+  "batch_size": 24,
+  "patience": 4,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "data_signature_sha256": "c9ed5b938bd8d16ba90dc7922e35ddd39d1c96db06ad0353d294ad71ad20d07f"
+}

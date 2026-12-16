@@ -1,0 +1,68 @@
+{
+  "dataset": "kritikseth/fruit-and-vegetable-image-recognition",
+  "dataset_link": "https://www.kaggle.com/datasets/kritikseth/fruit-and-vegetable-image-recognition",
+  "source_directory": "C:\\Users\\LIEN\\Documents\\Codex\\2026-12-07\\d-hoc-may-machinelearning\\work\\kaggle_original",
+  "class_names": [
+    "apple",
+    "banana",
+    "bell pepper",
+    "carrot",
+    "cucumber",
+    "mango",
+    "orange",
+    "potato",
+    "tomato",
+    "watermelon"
+  ],
+  "n_classes": 10,
+  "split_ratio": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "seed": 42,
+  "data_signature_sha256": "c9ed5b938bd8d16ba90dc7922e35ddd39d1c96db06ad0353d294ad71ad20d07f",
+  "n_images": 779,
+  "manifest_version": 2,
+  "split_method": "stratified_perceptual_groups_v1",
+  "group_count": 772,
+  "near_duplicate_extras": 7,
+  "split_counts": {
+    "train": 544,
+    "validation": 118,
+    "test": 117
+  },
+  "class_counts": {
+    "apple": 71,
+    "banana": 73,
+    "bell pepper": 86,
+    "carrot": 78,
+    "cucumber": 86,
+    "mango": 76,
+    "orange": 65,
+    "potato": 74,
+    "tomato": 90,
+    "watermelon": 80
+  },
+  "available_classes": [
+    "apple",
+    "banana",
+    "bell pepper",
+    "carrot",
+    "cucumber",
+    "mango",
+    "orange",
+    "potato",
+    "tomato",
+    "watermelon"
+  ],
+  "exact_duplicate_removed": 233,
+  "damaged_skipped": [],
+  "duplicate_conflicting_labels": [],
+  "conflicting_unique_images_removed": 0,
+  "source_counts": {
+    "train": 769,
+    "validation": 9,
+    "test": 1
+  }
+}

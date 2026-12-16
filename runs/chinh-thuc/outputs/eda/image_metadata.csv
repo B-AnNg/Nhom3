@@ -1,0 +1,780 @@
+path,label,split,width,height,aspect_ratio,format
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_23.jpg,apple,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_34.jpg,carrot,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_85.jpg,cucumber,train,900,900,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_10.jpg,cucumber,train,600,441,1.3605,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_39.jpg,watermelon,train,864,576,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_49.jpg,bell pepper,train,1535,2048,0.7495,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_47.jpg,cucumber,train,4608,3456,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_96.jpg,tomato,train,960,720,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_67.jpg,mango,train,1200,628,1.9108,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_22.jpg,cucumber,train,1024,1240,0.8258,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_20.jpg,carrot,train,400,300,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_82.png,cucumber,train,454,586,0.7747,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_90.jpg,banana,train,1024,768,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_80.jpg,apple,train,1500,1125,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_47.jpg,carrot,train,558,600,0.93,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_53.jpg,carrot,train,1156,1500,0.7707,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_34.jpg,cucumber,train,600,450,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_46.png,tomato,train,2683,3000,0.8943,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_11.jpg,orange,train,1936,1936,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_48.jpg,potato,train,2272,1704,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_89.jpg,tomato,train,1800,1125,1.6,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_66.jpg,watermelon,train,1920,1080,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_51.jpg,orange,train,957,1300,0.7362,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_61.jpg,watermelon,train,1879,1253,1.4996,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_62.jpg,watermelon,train,600,350,1.7143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_57.jpg,bell pepper,train,3464,2309,1.5002,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_16.jpg,potato,train,1200,919,1.3058,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_22.jpg,mango,train,1132,1696,0.6675,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_55.jpg,tomato,train,600,600,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_63.jpg,banana,train,213,284,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_21.jpg,bell pepper,train,2816,2112,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_41.png,cucumber,train,512,512,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_60.png,orange,train,256,256,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_93.jpg,bell pepper,train,5184,3456,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_83.jpg,cucumber,train,1001,665,1.5053,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_53.png,banana,train,400,265,1.5094,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_67.jpg,banana,train,2679,1506,1.7789,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\cucumber\Image_7.jpg,cucumber,train,3463,2309,1.4998,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_50.jpg,tomato,train,800,800,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\banana\Image_4.jpg,banana,train,851,478,1.7803,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_71.jpg,potato,train,1920,1920,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_19.jpg,bell pepper,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_63.jpg,mango,train,1440,2560,0.5625,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_37.jpg,apple,train,1024,440,2.3273,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_51.jpeg,banana,train,1024,768,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_37.jpg,watermelon,train,900,600,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_13.jpg,orange,train,2260,2175,1.0391,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_82.jpg,apple,train,448,375,1.1947,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_15.jpg,orange,train,700,700,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_56.jpg,apple,train,300,296,1.0135,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\cucumber\Image_2.jpg,cucumber,train,1500,1000,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_49.jpg,carrot,train,3888,2592,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_91.jpg,banana,train,7360,4912,1.4984,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_59.jpg,banana,train,704,938,0.7505,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_90.jpg,orange,train,1280,960,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_94.jpg,watermelon,train,800,400,2.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_54.jpg,banana,train,620,330,1.8788,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_51.jpg,watermelon,train,2500,1674,1.4934,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_67.jpg,watermelon,train,800,600,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_36.jpg,carrot,train,1300,828,1.57,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_50.jpg,mango,train,1024,770,1.3299,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_88.jpg,carrot,train,940,622,1.5113,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_43.jpg,orange,train,736,736,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_81.jpg,mango,train,640,425,1.5059,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_57.jpg,potato,train,1920,1280,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\potato\Image_5.JPG,potato,train,1200,809,1.4833,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\apple\Image_1.jpg,apple,train,2218,2216,1.0009,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\potato\Image_3.jpg,potato,train,795,1024,0.7764,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_31.JPG,watermelon,train,1600,1163,1.3758,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_88.jpg,cucumber,train,800,800,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_49.jpg,banana,train,1771,1265,1.4,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_65.jpg,carrot,train,900,950,0.9474,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_12.jpg,cucumber,train,1200,762,1.5748,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_34.jpg,apple,train,3968,4496,0.8826,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_43.png,banana,train,512,512,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\bell pepper\Image_5.jpg,bell pepper,train,1040,1300,0.8,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_59.png,cucumber,train,360,224,1.6071,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\tomato\Image_6.jpg,tomato,train,1200,1600,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_74.jpg,potato,train,1280,1911,0.6698,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_27.jpg,mango,train,920,1385,0.6643,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_39.jpg,cucumber,train,1024,1365,0.7502,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_52.jpg,mango,train,610,458,1.3319,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_71.jpg,cucumber,train,2592,1728,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_39.jpg,apple,train,3456,2298,1.5039,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_18.jpg,mango,train,850,585,1.453,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_38.png,cucumber,train,1000,1000,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_44.jpg,mango,train,1600,1067,1.4995,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_72.jpg,banana,train,640,480,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_27.jpg,carrot,train,1600,977,1.6377,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_56.jpg,potato,train,1396,785,1.7783,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_97.jpg,tomato,train,1280,1800,0.7111,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_26.jpg,carrot,train,2048,2048,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_29.jpg,tomato,train,800,710,1.1268,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_55.jpg,potato,train,1200,1800,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_73.jpg,banana,train,1484,986,1.5051,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_95.jpg,orange,train,400,300,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_27.jpg,banana,train,2000,1000,2.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_75.jpg,carrot,train,700,467,1.4989,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_9.jpg,bell pepper,train,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_85.jpg,watermelon,train,1280,731,1.751,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_35.jpg,mango,train,1024,686,1.4927,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_69.jpg,banana,train,995,615,1.6179,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_90.jpg,tomato,train,2990,2384,1.2542,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_44.jpg,watermelon,train,1200,1680,0.7143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_76.jpg,tomato,train,1500,1125,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_35.png,apple,train,512,512,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_68.jpg,orange,train,400,400,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\carrot\Image_9.jpeg,carrot,train,616,924,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_19.jpg,tomato,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_14.jpg,banana,train,770,1052,0.7319,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_23.jpg,cucumber,train,1024,1170,0.8752,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_15.jpg,potato,train,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_46.jpg,orange,train,848,566,1.4982,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_51.jpg,potato,train,500,486,1.0288,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_47.jpg,watermelon,train,800,365,2.1918,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_25.jpg,cucumber,train,1024,1175,0.8715,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_43.jpg,watermelon,train,267,260,1.0269,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\tomato\Image_8.jpg,tomato,train,2400,1800,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_86.jpg,bell pepper,train,600,800,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_51.jpg,tomato,train,600,600,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_36.jpg,orange,train,367,327,1.1223,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_22.jpg,tomato,train,683,1024,0.667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_90.jpg,carrot,train,500,500,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_61.jpg,potato,train,814,739,1.1015,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_95.jpg,bell pepper,train,1500,1000,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_42.jpg,watermelon,train,700,700,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_17.jpg,watermelon,train,620,600,1.0333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_32.jpg,orange,train,2048,1536,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_29.jpg,cucumber,train,4254,3273,1.2997,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_54.jpg,tomato,train,2000,2000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_56.jpg,carrot,train,3072,2048,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_38.jpg,mango,train,1200,799,1.5019,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_84.png,orange,train,860,697,1.2339,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_44.jpg,apple,train,1360,2040,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_69.jpg,apple,train,4900,4965,0.9869,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_26.jpg,apple,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_20.jpg,mango,train,1024,768,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_68.jpg,potato,train,4000,3000,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_50.jpg,apple,train,4635,3035,1.5272,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_63.jpg,watermelon,train,645,400,1.6125,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_68.jpg,cucumber,train,400,300,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_44.jpg,tomato,train,728,546,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\mango\Image_9.jpg,mango,train,600,600,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_16.jpg,banana,train,1200,630,1.9048,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_77.jpg,bell pepper,train,800,533,1.5009,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_43.jpg,cucumber,train,1024,768,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\bell pepper\Image_3.jpeg,bell pepper,train,2000,1347,1.4848,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_18.jpg,cucumber,train,1000,1333,0.7502,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_37.jpg,mango,train,600,365,1.6438,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_50.JPG,cucumber,train,980,735,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_11.jpg,bell pepper,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_65.jpg,orange,train,665,485,1.3711,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_56.jpg,watermelon,train,400,321,1.2461,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_51.jpg,apple,train,5887,2134,2.7587,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_52.jpg,bell pepper,train,1280,853,1.5006,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_76.jpg,carrot,train,900,950,0.9474,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_10.jpg,potato,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_57.jpg,carrot,train,720,720,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_70.jpg,cucumber,train,1024,681,1.5037,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_66.jpg,banana,train,768,1024,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_12.jpg,tomato,train,800,600,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_50.jpg,potato,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_56.jpg,bell pepper,train,216,270,0.8,GIF
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_22.jpg,bell pepper,train,1734,1156,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_7.jpg,apple,train,1200,1809,0.6633,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_44.jpg,banana,train,2000,1500,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_13.jpg,carrot,train,393,800,0.4913,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_37.jpg,bell pepper,train,450,299,1.505,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\cucumber\Image_9.jpg,cucumber,train,3500,2329,1.5028,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_62.jpg,mango,train,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\potato\Image_2.jpg,potato,train,894,894,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_14.jpeg,watermelon,train,1280,800,1.6,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\tomato\Image_7.jpg,tomato,train,1800,1200,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_67.jpg,carrot,train,1024,1024,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_83.jpg,potato,train,400,268,1.4925,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_68.png,carrot,train,486,486,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_53.jpg,tomato,train,1374,1455,0.9443,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_55.jpg,bell pepper,train,600,397,1.5113,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_14.jpeg,carrot,train,1280,960,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_93.jpg,carrot,train,375,500,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\watermelon\Image_3.jpg,watermelon,train,1200,1806,0.6645,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_58.jpg,carrot,train,1208,857,1.4096,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_13.jpg,tomato,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_66.jpg,mango,train,898,898,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_73.jpg,orange,train,1440,1920,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_38.jpg,watermelon,train,640,777,0.8237,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_46.jpg,banana,train,2000,1000,2.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_35.jpeg,tomato,train,1880,1000,1.88,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_49.jpg,mango,train,700,700,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_83.jpg,carrot,train,600,450,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_25.jpg,banana,train,480,360,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_80.png,carrot,train,1917,1155,1.6597,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_77.jpg,potato,train,640,480,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_40.jpg,bell pepper,train,1024,768,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_80.jpeg,cucumber,train,1080,1620,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_74.jpg,bell pepper,train,721,1024,0.7041,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_92.jpg,potato,train,500,500,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_38.jpg,orange,train,600,900,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_86.jpg,watermelon,train,973,933,1.0429,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_35.jpg,bell pepper,train,796,571,1.394,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_20.jpg,cucumber,train,2000,1409,1.4194,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_67.jpg,apple,train,573,382,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_8.jpg,potato,train,2000,1125,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_57.jpg,apple,train,1300,866,1.5012,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_32.jpg,watermelon,train,4608,3072,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\orange\Image_9.jpg,orange,train,2027,1812,1.1187,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_12.jpg,bell pepper,train,1600,1200,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_43.jpg,potato,train,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_18.jpg,watermelon,train,1200,1108,1.083,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\watermelon\Image_9.jpg,watermelon,train,1024,1170,0.8752,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_80.png,tomato,train,2790,1735,1.6081,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_83.png,banana,train,430,292,1.4726,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\apple\Image_4.jpg,apple,train,6228,4152,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_33.jpg,bell pepper,train,1200,628,1.9108,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_69.jpg,tomato,train,600,600,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_26.jpg,cucumber,train,400,300,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_24.jpg,banana,train,400,300,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\carrot\Image_3.jpg,carrot,train,1920,1275,1.5059,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_15.jpg,carrot,train,1600,1523,1.0506,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_83.jpg,tomato,train,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_63.jpg,potato,train,2209,3323,0.6648,MPO
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_16.jpg,watermelon,train,2121,1414,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\cucumber\Image_5.jpg,cucumber,train,1500,1000,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_41.jpg,carrot,train,626,343,1.8251,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_79.jpg,carrot,train,685,952,0.7195,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_25.jpg,tomato,train,900,950,0.9474,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_60.jpg,bell pepper,train,1200,1012,1.1858,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_49.jpg,watermelon,train,1502,1001,1.5005,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_17.JPG,orange,train,4224,3168,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_40.jpg,tomato,train,600,489,1.227,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_58.jpg,watermelon,train,2460,1793,1.372,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_40.jpg,orange,train,710,458,1.5502,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_52.jpg,cucumber,train,3836,2514,1.5259,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_58.jpg,tomato,train,1024,1240,0.8258,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_59.jpg,carrot,train,1200,1806,0.6645,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_84.png,potato,train,948,675,1.4044,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\watermelon\Image_8.jpg,watermelon,train,1536,960,1.6,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_79.png,mango,train,625,564,1.1082,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_88.png,banana,train,2674,2641,1.0125,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_40.jpg,apple,train,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_27.jpg,bell pepper,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\mango\Image_1.jpg,mango,train,1200,1200,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_60.jpg,apple,train,5184,2652,1.9548,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_36.jpg,watermelon,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_10.jpg,orange,train,3200,2504,1.278,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_49.jpg,potato,train,2079,2079,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_35.jpg,carrot,train,1024,683,1.4993,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_72.jpg,tomato,train,1200,949,1.2645,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_28.jpg,bell pepper,train,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\mango\Image_8.jpg,mango,train,800,800,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\bell pepper\Image_8.jpg,bell pepper,train,4288,2848,1.5056,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_87.jpg,orange,train,800,533,1.5009,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_38.jpg,potato,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_21.jpg,orange,train,721,590,1.222,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_77.jpg,tomato,train,1280,887,1.4431,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\orange\Image_8.jpeg,orange,train,4937,3533,1.3974,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_25.jpg,orange,train,991,1024,0.9678,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_42.jpg,bell pepper,train,1200,916,1.31,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_98.jpg,tomato,train,1200,628,1.9108,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_86.jpg,mango,train,1280,853,1.5006,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_79.jpg,watermelon,train,399,271,1.4723,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_87.jpg,tomato,train,1000,739,1.3532,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\potato\Image_6.jpg,potato,train,876,493,1.7769,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_43.jpg,bell pepper,train,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_14.jpg,orange,train,1132,1696,0.6675,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\bell pepper\Image_4.jpg,bell pepper,train,4344,3475,1.2501,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_73.jpg,mango,train,1024,770,1.3299,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_70.jpg,orange,train,3088,2056,1.5019,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_48.png,tomato,train,512,512,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_78.jpg,carrot,train,800,800,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_78.jpg,cucumber,train,900,950,0.9474,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\validation\banana\Image_8.jpg,banana,train,1200,794,1.5113,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_85.jpg,mango,train,540,918,0.5882,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_33.jpg,cucumber,train,2560,1920,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_28.jpg,tomato,train,960,640,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_41.png,bell pepper,train,872,570,1.5298,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_47.jpg,potato,train,2908,1835,1.5847,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\tomato\Image_9.jpg,tomato,train,802,1200,0.6683,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_26.jpg,watermelon,train,731,533,1.3715,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_27.jpg,tomato,train,3000,1995,1.5038,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_62.png,tomato,train,460,460,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_89.png,watermelon,train,390,400,0.975,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_23.jpg,potato,train,2000,1000,2.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_45.jpg,tomato,train,700,800,0.875,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_76.jpg,potato,train,1707,1280,1.3336,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_33.jpg,mango,train,652,552,1.1812,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_18.jpg,orange,train,1536,1024,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_46.jpg,watermelon,train,1868,1050,1.779,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_10.jpg,bell pepper,train,1200,627,1.9139,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_62.jpg,bell pepper,train,600,397,1.5113,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_11.png,banana,train,200,243,0.823,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_54.jpg,apple,train,1200,828,1.4493,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_51.jpg,bell pepper,train,900,1350,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_86.jpg,carrot,train,600,600,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_24.jpg,mango,train,1600,1279,1.251,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_24.jpg,tomato,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_23.jpg,bell pepper,train,1024,1200,0.8533,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_45.jpg,mango,train,810,540,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_68.jpg,mango,train,1936,1296,1.4938,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_37.jpg,tomato,train,2592,3872,0.6694,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_67.jpg,potato,train,1098,960,1.1438,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_14.jpg,cucumber,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_77.jpg,banana,train,230,318,0.7233,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_26.jpg,bell pepper,train,1936,2592,0.7469,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_56.jpg,orange,train,2000,1000,2.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_16.jpg,tomato,train,960,1280,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_27.jpg,watermelon,train,423,333,1.2703,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_100.jpg,carrot,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_12.jpg,carrot,train,950,950,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_42.jpg,mango,train,800,500,1.6,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_11.png,mango,train,928,889,1.0439,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\cucumber\Image_3.jpg,cucumber,train,850,611,1.3912,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_54.jpg,potato,train,350,233,1.5021,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_42.png,cucumber,train,512,276,1.8551,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_23.jpg,banana,train,1200,1600,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_46.jpg,mango,train,960,1440,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_45.jpg,orange,train,800,800,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_19.jpg,apple,train,1200,1840,0.6522,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_47.jpg,banana,train,4130,1968,2.0986,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\potato\Image_7.jpg,potato,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\potato\Image_4.jpg,potato,train,620,349,1.7765,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_23.jpg,tomato,train,3872,2592,1.4938,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_15.jpg,watermelon,train,600,424,1.4151,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_69.jpg,mango,train,2009,3846,0.5224,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_79.jpg,potato,train,1154,768,1.5026,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\tomato\Image_5.jpg,tomato,train,1600,1064,1.5038,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\orange\Image_7.jpg,orange,train,3485,2548,1.3677,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_55.png,cucumber,train,600,600,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_70.jpg,tomato,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_26.jpg,mango,train,1000,600,1.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_78.jpg,potato,train,1000,635,1.5748,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_56.jpg,tomato,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_34.jpg,mango,train,1400,1400,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_37.jpg,banana,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_70.jpg,bell pepper,train,1024,1365,0.7502,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_85.jpg,carrot,train,300,300,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_73.jpg,tomato,train,3464,2309,1.5002,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_50.jpg,carrot,train,324,235,1.3787,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_88.jpg,watermelon,train,1000,661,1.5129,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_58.jpg,cucumber,train,800,800,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_18.jpg,apple,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_81.jpg,carrot,train,600,450,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_54.jpg,bell pepper,train,680,1020,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_57.jpg,cucumber,train,1754,1500,1.1693,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\orange\Image_6.jpg,orange,train,5456,3632,1.5022,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_65.jpg,bell pepper,train,1024,640,1.6,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\mango\Image_6.jpg,mango,train,3648,2736,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_24.jpg,apple,train,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_60.jpg,potato,train,1359,1096,1.24,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_13.jpg,bell pepper,train,1024,1200,0.8533,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_79.jpg,banana,train,3456,2304,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_90.jpg,watermelon,train,908,504,1.8016,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_45.jpg,watermelon,train,1227,1227,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\bell pepper\Image_10.jpg,bell pepper,train,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_17.jpg,tomato,train,402,600,0.67,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_52.jpg,apple,train,1118,610,1.8328,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_45.jpg,cucumber,train,1100,1648,0.6675,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_31.png,tomato,train,2438,2337,1.0432,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_53.JPG,cucumber,train,1200,1600,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_12.jpg,mango,train,3665,2429,1.5089,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_79.jpg,orange,train,300,250,1.2,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\watermelon\Image_10.jpg,watermelon,train,2511,1872,1.3413,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_83.jpg,watermelon,train,1576,1050,1.501,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\tomato\Image_2.jpg,tomato,train,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_70.jpg,carrot,train,500,500,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_33.jpg,tomato,train,1600,1200,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_91.jpg,carrot,train,1000,562,1.7794,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_69.png,potato,train,2181,1674,1.3029,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_44.png,carrot,train,1024,1024,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_15.jpg,banana,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_58.png,banana,train,768,576,1.3333,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_20.jpg,potato,train,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_29.jpg,bell pepper,train,1200,797,1.5056,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_75.jpg,bell pepper,train,400,300,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_78.jpg,watermelon,train,700,420,1.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_86.jpg,potato,train,3264,2448,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_75.jpg,banana,train,600,800,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_66.jpg,cucumber,train,1024,681,1.5037,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_75.jpg,mango,train,627,338,1.855,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_30.jpeg,potato,train,1280,1024,1.25,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_77.jpg,cucumber,train,488,488,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_92.png,apple,train,1252,1211,1.0339,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_81.jpg,watermelon,train,5472,3648,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\apple\Image_9.jpg,apple,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_68.jpg,apple,train,400,546,0.7326,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_73.jpg,cucumber,train,1000,563,1.7762,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_45.jpg,potato,train,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_13.JPG,cucumber,train,3872,2592,1.4938,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_20.jpg,bell pepper,train,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\mango\Image_2.jpg,mango,train,1500,1250,1.2,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_39.jpg,bell pepper,train,500,331,1.5106,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\watermelon\Image_7.jpg,watermelon,train,1200,628,1.9108,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\potato\Image_9.jpg,potato,train,640,960,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_71.jpg,mango,train,1037,692,1.4986,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_67.jpg,orange,train,288,240,1.2,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_34.jpg,tomato,train,1160,774,1.4987,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\apple\Image_5.jpg,apple,train,800,863,0.927,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_15.jpg,bell pepper,train,680,453,1.5011,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_64.jpg,banana,train,1035,630,1.6429,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\carrot\Image_8.jpg,carrot,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_88.jpg,mango,train,600,600,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_83.jpg,bell pepper,train,630,420,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_21.jpg,mango,train,1500,1000,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\potato\Image_1.jpg,potato,train,1200,801,1.4981,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_76.JPG,cucumber,train,480,480,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_79.jpg,tomato,train,250,250,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_39.jpg,mango,train,700,525,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_36.jpeg,cucumber,train,700,1195,0.5858,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_32.jpg,mango,train,1263,1064,1.187,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_22.jpg,watermelon,train,1024,1024,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_39.jpg,tomato,train,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_25.jpg,apple,train,1275,1650,0.7727,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_68.jpg,banana,train,1920,1440,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\apple\Image_7.jpg,apple,train,1024,683,1.4993,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_9.jpg,banana,train,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_16.jpg,cucumber,train,6183,4126,1.4985,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\orange\Image_3.jpg,orange,train,1920,1080,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_40.jpg,cucumber,train,1800,850,2.1176,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_44.jpg,potato,train,1596,1280,1.2469,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_53.jpg,watermelon,train,600,450,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\potato\Image_8.jpg,potato,train,550,550,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_74.jpg,cucumber,train,1024,683,1.4993,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_60.jpg,tomato,train,1920,1080,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_89.jpg,bell pepper,train,1024,768,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_50.jpg,bell pepper,train,1280,960,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\watermelon\Image_6.jpg,watermelon,train,800,800,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_31.jpg,banana,train,1024,1296,0.7901,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_82.jpg,potato,train,1698,1131,1.5013,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_52.jpg,banana,train,1000,563,1.7762,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_68.jpg,tomato,train,2144,1424,1.5056,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\carrot\Image_5.jpg,carrot,train,1600,1066,1.5009,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_76.png,apple,train,496,496,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_82.jpg,bell pepper,train,2226,2891,0.77,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\apple\Image_8.jpg,apple,train,1188,810,1.4667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_59.jpg,mango,train,2448,2448,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_34.jpg,watermelon,train,3311,2217,1.4935,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_50.jpg,banana,train,1200,1180,1.0169,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_84.jpg,cucumber,train,800,552,1.4493,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_32.jpg,cucumber,train,1920,1580,1.2152,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_48.jpg,apple,train,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_29.jpg,carrot,train,1500,1500,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_84.jpg,watermelon,train,428,280,1.5286,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_73.jpg,bell pepper,train,1250,833,1.5006,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_23.jpg,carrot,train,1000,917,1.0905,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_63.jpg,apple,train,826,465,1.7763,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_11.jpg,tomato,train,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_79.jpg,cucumber,train,500,500,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_31.jpg,mango,train,300,400,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_90.jpg,cucumber,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_26.jpg,tomato,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_44.jpg,orange,train,1733,1094,1.5841,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\cucumber\Image_8.jpg,cucumber,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_62.jpg,potato,train,550,500,1.1,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_70.jpg,watermelon,train,302,285,1.0596,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_59.png,apple,train,1340,1676,0.7995,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_16.jpg,apple,train,250,249,1.004,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_39.jpeg,orange,train,1600,1116,1.4337,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_29.png,mango,train,500,413,1.2107,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_55.jpg,carrot,train,900,950,0.9474,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_43.jpg,tomato,train,600,600,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_68.jpeg,bell pepper,train,600,600,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_29.jpg,orange,train,1600,1200,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\potato\Image_10.jpg,potato,train,300,199,1.5075,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\carrot\Image_2.jpg,carrot,train,1600,1250,1.28,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_55.jpg,watermelon,train,1000,500,2.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_55.jpg,apple,train,3447,1897,1.8171,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\apple\Image_6.JPG,apple,train,1200,1600,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_52.jpg,tomato,train,800,600,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_59.jpg,tomato,train,600,444,1.3514,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_36.jpg,bell pepper,train,1024,1022,1.002,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_14.jpg,mango,train,1162,778,1.4936,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_77.jpg,carrot,train,900,600,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_37.jpg,carrot,train,955,503,1.8986,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_56.jpg,cucumber,train,1260,855,1.4737,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_23.jpg,orange,train,458,448,1.0223,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_64.jpg,bell pepper,train,640,427,1.4988,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_42.jpg,apple,train,3454,2669,1.2941,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_91.jpeg,cucumber,train,600,450,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\mango\Image_3.jpg,mango,train,800,599,1.3356,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_64.jpg,apple,train,400,344,1.1628,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_22.jpg,orange,train,1024,750,1.3653,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_24.jpg,watermelon,train,540,700,0.7714,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_36.jpg,apple,train,1200,1600,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_25.jpg,mango,train,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_94.jpg,bell pepper,train,5184,3456,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_30.jpg,orange,train,1440,1080,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_84.jpg,banana,train,700,700,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\cucumber\Image_1.jpg,cucumber,train,4000,3000,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_71.jpg,carrot,train,243,400,0.6075,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_90.jpg,bell pepper,train,670,370,1.8108,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_21.jpg,apple,train,3200,2400,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_25.jpg,watermelon,train,940,788,1.1929,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\mango\Image_10.jpg,mango,train,558,600,0.93,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_48.png,banana,train,1388,895,1.5508,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_72.jpg,potato,train,310,310,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_90.png,mango,train,631,576,1.0955,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_100.jpg,cucumber,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_32.jpg,banana,train,3800,2812,1.3514,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_42.png,tomato,train,305,381,0.8005,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_49.jpg,apple,train,1200,742,1.6173,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_90.jpg,apple,train,1027,718,1.4304,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_55.jpg,orange,train,1008,567,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_10.jpg,apple,train,1200,1200,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_15.jpg,cucumber,train,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_21.jpg,watermelon,train,2880,1620,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_31.jpg,apple,train,1200,1198,1.0017,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_23.png,mango,train,1200,1050,1.1429,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_58.jpg,potato,train,1500,1125,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_43.jpg,apple,train,1056,1260,0.8381,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_47.jpg,mango,train,592,406,1.4581,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\carrot\Image_6.jpg,carrot,train,953,1300,0.7331,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_85.jpg,banana,train,650,400,1.625,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_15.jpg,tomato,train,407,435,0.9356,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_65.png,apple,train,520,420,1.2381,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_89.jpg,potato,train,1080,790,1.3671,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\banana\Image_2.jpg,banana,train,480,360,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_28.jpg,banana,train,736,1319,0.558,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_55.jpg,banana,train,800,533,1.5009,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_41.jpg,watermelon,train,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_31.jpg,carrot,train,1180,1124,1.0498,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_36.jpg,mango,train,1000,750,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_72.jpg,orange,train,425,425,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_92.jpg,watermelon,train,1024,683,1.4993,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_34.jpg,orange,train,1300,1088,1.1949,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\banana\Image_5.jpg,banana,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_66.jpg,carrot,train,750,500,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_48.png,bell pepper,train,1929,2589,0.7451,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_45.jpg,apple,train,1024,1024,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_24.jpg,bell pepper,train,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_73.jpeg,carrot,train,400,483,0.8282,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_30.jpg,tomato,train,1072,1706,0.6284,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\banana\Image_6.jpg,banana,train,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_86.jpg,banana,train,640,426,1.5023,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_50.jpg,watermelon,train,1024,750,1.3653,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_26.jpg,orange,train,3888,2592,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_64.jpg,potato,train,1632,1224,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\carrot\Image_4.png,carrot,train,1920,1080,1.7778,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_53.jpg,bell pepper,train,2272,1704,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_25.jpg,bell pepper,train,1000,684,1.462,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\banana\Image_3.jpg,banana,train,1200,1057,1.1353,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\bell pepper\Image_7.jpg,bell pepper,train,2592,1936,1.3388,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_42.png,orange,train,868,1220,0.7115,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_81.jpg,tomato,train,700,700,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_63.jpg,carrot,train,2592,1936,1.3388,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_61.jpg,cucumber,train,424,240,1.7667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\orange\Image_4.jpg,orange,validation,3008,2000,1.504,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_34.jpg,bell pepper,validation,768,1024,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\banana\Image_9.jpg,banana,validation,480,360,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_69.jpg,bell pepper,validation,1200,869,1.3809,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_58.jpg,apple,validation,1080,1080,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_43.jpg,mango,validation,900,597,1.5075,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_85.jpg,bell pepper,validation,1300,957,1.3584,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_34.jpg,potato,validation,1200,798,1.5038,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_11.jpg,carrot,validation,2000,1334,1.4993,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_27.jpg,apple,validation,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_17.jpg,cucumber,validation,900,900,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_51.jpg,carrot,validation,264,312,0.8462,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_38.jpg,tomato,validation,1600,1200,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\bell pepper\Image_1.jpg,bell pepper,validation,5616,3744,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_25.jpg,carrot,validation,1024,578,1.7716,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_84.jpg,bell pepper,validation,1280,1920,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_13.jpg,banana,validation,387,221,1.7511,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_65.jpg,tomato,validation,832,624,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_28.jpg,apple,validation,283,424,0.6675,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_76.jpg,bell pepper,validation,927,1024,0.9053,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_56.png,mango,validation,500,500,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_41.jpg,tomato,validation,1600,2838,0.5638,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_52.jpg,orange,validation,676,296,2.2838,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_24.jpg,orange,validation,1200,1812,0.6623,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_19.png,watermelon,validation,6238,6240,0.9997,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_41.jpg,mango,validation,2048,2048,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_27.jpg,orange,validation,578,509,1.1356,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\watermelon\Image_2.jpg,watermelon,validation,1061,720,1.4736,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\cucumber\Image_4.jpg,cucumber,validation,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_13.jpg,mango,validation,1600,800,2.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_86.jpg,tomato,validation,1000,699,1.4306,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_41.jpg,banana,validation,1024,679,1.5081,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_100.jpg,banana,validation,1200,794,1.5113,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_96.jpg,watermelon,validation,1438,2165,0.6642,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_32.jpg,apple,validation,1200,1083,1.108,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_66.jpg,potato,validation,447,286,1.5629,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_48.jpg,cucumber,validation,700,644,1.087,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\mango\Image_7.jpg,mango,validation,1090,1100,0.9909,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_42.jpg,carrot,validation,682,1024,0.666,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_21.jpg,tomato,validation,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_63.jpg,orange,validation,2000,1000,2.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_62.jpg,banana,validation,800,405,1.9753,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_71.jpg,bell pepper,validation,1024,768,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_60.jpg,carrot,validation,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_81.jpg,cucumber,validation,2048,1536,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_32.JPG,bell pepper,validation,1600,1200,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_17.jpeg,carrot,validation,256,256,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_53.jpg,mango,validation,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\watermelon\Image_4.jpg,watermelon,validation,1400,1101,1.2716,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_29.jpg,watermelon,validation,887,668,1.3278,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_74.jpg,tomato,validation,900,900,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_61.jpg,apple,validation,720,1520,0.4737,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_75.jpg,cucumber,validation,900,900,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_46.png,potato,validation,900,637,1.4129,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_52.jpg,potato,validation,1500,1125,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_28.jpg,orange,validation,1164,1746,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_85.jpg,potato,validation,900,501,1.7964,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_40.jpg,watermelon,validation,379,314,1.207,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_89.jpg,cucumber,validation,709,350,2.0257,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_65.jpg,watermelon,validation,2048,1363,1.5026,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_66.jpg,tomato,validation,500,361,1.385,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_69.jpg,watermelon,validation,2242,1462,1.5335,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_13.jpg,watermelon,validation,1200,941,1.2752,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_90.png,potato,validation,339,220,1.5409,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_53.jpg,potato,validation,1154,768,1.5026,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\apple\Image_3.jpg,apple,validation,2000,1000,2.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_16.jpg,bell pepper,validation,1208,808,1.495,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_24.jpg,carrot,validation,300,300,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_73.jpg,watermelon,validation,1000,875,1.1429,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_82.jpg,banana,validation,1024,415,2.4675,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_21.jpg,cucumber,validation,1280,853,1.5006,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_31.jpg,potato,validation,1080,1620,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_78.jpg,apple,validation,2251,1688,1.3335,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_48.jpg,mango,validation,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_63.jpg,tomato,validation,2400,1606,1.4944,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_62.jpg,apple,validation,2500,2656,0.9413,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_40.jpg,carrot,validation,703,1300,0.5408,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_61.jpg,bell pepper,validation,515,438,1.1758,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_72.png,bell pepper,validation,576,600,0.96,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_19.jpg,cucumber,validation,4898,4345,1.1273,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_27.jpg,cucumber,validation,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_30.jpg,watermelon,validation,800,418,1.9139,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_81.png,apple,validation,1897,1190,1.5941,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_33.jpg,potato,validation,3072,2304,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_84.jpg,carrot,validation,700,315,2.2222,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_32.jpg,carrot,validation,900,950,0.9474,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_88.jpg,bell pepper,validation,800,499,1.6032,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_49.JPG,cucumber,validation,1059,1600,0.6619,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_16.jpg,orange,validation,2785,1672,1.6657,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_84.jpg,tomato,validation,2008,3008,0.6676,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_18.jpg,tomato,validation,2329,3500,0.6654,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_51.png,mango,validation,800,520,1.5385,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_32.jpg,potato,validation,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_65.png,banana,validation,1903,2331,0.8164,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_61.jpg,carrot,validation,1100,1100,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_57.jpg,tomato,validation,300,300,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_40.jpg,banana,validation,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_33.jpg,apple,validation,2000,2000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_47.jpg,tomato,validation,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\orange\Image_2.jpg,orange,validation,1280,719,1.7803,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_28.jpg,watermelon,validation,6000,3109,1.9299,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_28.jpg,cucumber,validation,1275,936,1.3622,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\orange\Image_5.jpg,orange,validation,1024,1024,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_91.jpg,tomato,validation,800,800,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_45.jpg,banana,validation,1500,999,1.5015,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_56.jpg,banana,validation,4500,3243,1.3876,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_22.png,potato,validation,160,271,0.5904,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_87.jpg,mango,validation,1400,2108,0.6641,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\tomato\Image_1.jpg,tomato,validation,1600,1067,1.4995,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_64.jpg,mango,validation,800,1200,0.6667,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_46.png,bell pepper,validation,872,389,2.2416,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_69.jpg,carrot,validation,264,312,0.8462,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_76.jpg,banana,validation,1600,1067,1.4995,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_69.jpg,cucumber,validation,400,300,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_77.jpg,orange,validation,778,1123,0.6928,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_63.jpg,cucumber,validation,1200,1600,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_28.jpg,mango,validation,1600,1115,1.435,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_11.jpg,potato,test,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_59.jpg,watermelon,test,2613,1980,1.3197,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_12.jpg,orange,test,5184,3456,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_67.jpg,tomato,test,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_19.jpg,orange,test,3888,2592,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_31.jpeg,bell pepper,test,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_87.jpg,apple,test,1920,1280,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\mango\Image_5.jpg,mango,test,5184,3456,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_72.jpg,carrot,test,1000,750,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_94.jpg,potato,test,455,315,1.4444,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_28.jpg,potato,test,480,360,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_37.jpg,orange,test,972,1360,0.7147,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_80.png,banana,test,300,367,0.8174,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_23.jpg,watermelon,test,800,600,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_62.png,carrot,test,2972,1820,1.633,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_20.jpg,tomato,test,2978,1494,1.9933,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_76.jpg,orange,test,2560,1600,1.6,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_52.jpg,watermelon,test,4416,3312,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\orange\Image_1.png,orange,test,1173,1200,0.9775,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_95.jpg,watermelon,test,900,600,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\apple\Image_2.jpg,apple,test,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_80.png,potato,test,872,512,1.7031,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_24.jpg,cucumber,test,500,650,0.7692,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_31.jpg,cucumber,test,1300,1300,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_38.jpg,bell pepper,test,500,450,1.1111,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_19.jpg,mango,test,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_54.jpg,mango,test,640,425,1.5059,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_38.jpg,apple,test,511,440,1.1614,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_20.jpg,orange,test,594,622,0.955,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_91.jpg,watermelon,test,2223,1884,1.1799,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_37.jpg,cucumber,test,1200,801,1.4981,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_74.jpg,orange,test,350,350,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_54.jpg,carrot,test,720,720,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_33.png,watermelon,test,718,1004,0.7151,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_47.jpg,apple,test,1068,1600,0.6675,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_16.jpg,mango,test,1600,1191,1.3434,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_88.jpg,orange,test,1024,768,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_78.jpg,tomato,test,745,533,1.3977,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_17.JPG,mango,test,1600,899,1.7798,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_68.jpg,watermelon,test,800,416,1.9231,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_83.jpg,mango,test,1000,750,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_57.jpg,watermelon,test,1600,1200,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_15.jpg,mango,test,1024,768,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\banana\Image_1.jpg,banana,test,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_64.jpg,cucumber,test,1024,715,1.4322,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_88.jpeg,potato,test,1514,1047,1.446,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_33.jpg,orange,test,2304,3072,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_3.jpeg,bell pepper,test,2000,1347,1.4848,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_66.jpg,bell pepper,test,1464,1864,0.7854,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_71.jpg,banana,test,1000,780,1.2821,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\orange\Image_85.jpg,orange,test,736,754,0.9761,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_87.jpg,cucumber,test,800,800,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_81.jpeg,banana,test,735,400,1.8375,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\banana\Image_8.jpg,banana,test,1200,794,1.5113,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_57.jpg,banana,test,1000,738,1.355,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_14.jpg,tomato,test,1600,1200,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_83.png,apple,test,375,450,0.8333,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_20.jpg,apple,test,986,1080,0.913,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_92.jpg,banana,test,1725,3264,0.5285,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_52.jpg,carrot,test,700,700,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\carrot\Image_1.jpg,carrot,test,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_92.JPG,cucumber,test,1200,1600,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_71.png,apple,test,2533,1423,1.78,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_75.jpeg,tomato,test,2048,1536,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_61.jpg,tomato,test,900,900,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_89.jpg,banana,test,4320,3240,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_73.jpg,potato,test,1698,1131,1.5013,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_14.jpg,potato,test,1024,1444,0.7091,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\cucumber\Image_6.jpg,cucumber,test,994,615,1.6163,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_44.jpg,bell pepper,test,900,1066,0.8443,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_46.jpg,carrot,test,819,585,1.4,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_82.jpg,carrot,test,3008,2000,1.504,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_30.jpg,cucumber,test,945,1024,0.9229,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\carrot\Image_7.JPG,carrot,test,960,1280,0.75,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_17.jpg,apple,test,1200,800,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\watermelon\Image_5.jpg,watermelon,test,2715,1810,1.5,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_20.jpg,watermelon,test,660,535,1.2336,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_86.jpg,apple,test,1920,1080,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_45.jpg,bell pepper,test,800,467,1.7131,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_61.jpg,mango,test,400,345,1.1594,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_47.png,bell pepper,test,428,238,1.7983,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_44.jpg,cucumber,test,1920,1920,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\tomato\Image_3.jpg,tomato,test,2008,2008,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_32.jpg,tomato,test,850,1170,0.7265,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_82.jpg,tomato,test,387,387,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_29.jpg,potato,test,1000,662,1.5106,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_54.png,cucumber,test,2528,2639,0.9579,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_86.jpg,cucumber,test,800,533,1.5009,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_63.jpg,bell pepper,test,1200,630,1.9048,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_21.JPG,banana,test,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_30.jpg,mango,test,1200,628,1.9108,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_78.jpg,bell pepper,test,600,600,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_91.jpg,potato,test,620,350,1.7714,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_30.jpg,bell pepper,test,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_81.jpg,potato,test,1200,798,1.5038,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\mango\Image_4.jpg,mango,test,1600,1071,1.4939,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\tomato\Image_4.jpg,tomato,test,3353,2384,1.4065,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_55.JPG,mango,test,1200,900,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_93.jpg,tomato,test,948,710,1.3352,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_35.jpg,cucumber,test,1024,1120,0.9143,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\watermelon\Image_1.jpg,watermelon,test,5114,4795,1.0665,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\watermelon\Image_35.jpg,watermelon,test,2000,1000,2.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_14.jpg,bell pepper,test,1359,931,1.4597,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_28.jpg,carrot,test,1280,720,1.7778,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_71.jpg,tomato,test,848,636,1.3333,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_53.png,apple,test,1119,1587,0.7051,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_64.jpg,carrot,test,630,946,0.666,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\tomato\Image_8.jpg,tomato,test,1000,1000,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\test\bell pepper\Image_6.jpg,bell pepper,test,800,800,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\potato\Image_65.png,potato,test,375,300,1.25,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\carrot\Image_89.jpg,carrot,test,1103,1300,0.8485,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_61.png,banana,test,256,256,1.0,PNG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\cucumber\Image_46.jpg,cucumber,test,480,308,1.5584,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\mango\Image_77.jpg,mango,test,735,1103,0.6664,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\bell pepper\Image_79.JPG,bell pepper,test,220,147,1.4966,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\apple\Image_41.jpg,apple,test,900,900,1.0,JPEG
+C:\Users\cohotrh\.cache\kagglehub\datasets\kritikseth\fruit-and-vegetable-image-recognition\versions\8\train\banana\Image_42.jpg,banana,test,1000,1000,1.0,JPEG

@@ -1,0 +1,7 @@
+{
+  "search_iter": 3,
+  "folds": 3,
+  "jobs": 1,
+  "seed": 42,
+  "data_signature_sha256": "c9ed5b938bd8d16ba90dc7922e35ddd39d1c96db06ad0353d294ad71ad20d07f"
+}

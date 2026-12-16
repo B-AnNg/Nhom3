@@ -1,0 +1,25 @@
+{
+  "n_classes": 10,
+  "class_names": [
+    "apple",
+    "banana",
+    "bell pepper",
+    "carrot",
+    "cucumber",
+    "mango",
+    "orange",
+    "potato",
+    "tomato",
+    "watermelon"
+  ],
+  "n_images": 779,
+  "split_counts": {
+    "train": 545,
+    "validation": 117,
+    "test": 117
+  },
+  "exact_duplicate_removed": 233,
+  "damaged_skipped": [],
+  "seed": 42,
+  "data_signature_sha256": "7a7a58065b8cca5b796828bdc2eb30bce71c5d6b651795c032eb949635f5c8e6"
+}

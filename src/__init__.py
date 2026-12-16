@@ -1,0 +1,1 @@
+"""Gói mã nguồn lõi cho đồ án phân loại rau củ quả Nhóm 3."""

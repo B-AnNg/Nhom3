@@ -1,0 +1,11 @@
+,apple,banana,bell pepper,carrot,cucumber,mango,orange,potato,tomato,watermelon
+apple,5,3,0,0,0,0,1,0,1,1
+banana,0,6,2,0,0,1,2,0,0,0
+bell pepper,2,0,4,0,0,1,1,0,4,1
+carrot,0,0,4,5,0,1,0,1,0,0
+cucumber,1,2,3,0,3,0,1,0,1,2
+mango,3,2,0,0,0,1,1,3,1,1
+orange,1,0,1,0,0,1,1,2,4,0
+potato,2,0,3,0,0,0,1,2,2,1
+tomato,1,0,2,1,0,0,0,2,6,1
+watermelon,2,0,2,1,0,0,1,0,3,3

@@ -1,0 +1,2 @@
+model,family,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,val_f1_macro,cv_f1_macro,train_seconds,params,data_signature_sha256
+MobileNetV2,deep_learning,0.8803418803418803,0.8906926406926405,0.8795337995337995,0.8823117503297414,0.886964886964887,0.8803418803418803,0.8809047680745166,0.9485116024662302,,755.979,"{""epochs"": 10, ""fine_tune_epochs"": 5, ""lr_ft"": 1e-05}",7a7a58065b8cca5b796828bdc2eb30bce71c5d6b651795c032eb949635f5c8e6

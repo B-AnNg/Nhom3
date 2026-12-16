@@ -1,0 +1,59 @@
+{
+  "ready_for_experiment_report": true,
+  "checks_passed": 13,
+  "checks_total": 13,
+  "checks": {
+    "dataset_manifest": {
+      "status": "PASS",
+      "details": "Chạy python -m src.prepare với đường dẫn ảnh Kaggle thật."
+    },
+    "stratified_splits": {
+      "status": "PASS",
+      "details": "{'train': 544, 'validation': 118, 'test': 117}"
+    },
+    "eda": {
+      "status": "PASS",
+      "details": ""
+    },
+    "results_13_models": {
+      "status": "PASS",
+      "details": "Có 13/13 mô hình nền; tất cả phải thuộc cùng một split."
+    },
+    "classical_checkpoints": {
+      "status": "PASS",
+      "details": "12 checkpoint ML"
+    },
+    "mobilenet_checkpoint": {
+      "status": "PASS",
+      "details": ""
+    },
+    "best_model": {
+      "status": "PASS",
+      "details": ""
+    },
+    "confusion_matrices": {
+      "status": "PASS",
+      "details": ""
+    },
+    "error_analysis": {
+      "status": "PASS",
+      "details": ""
+    },
+    "comparison_charts": {
+      "status": "PASS",
+      "details": ""
+    },
+    "report_chapter_3_4": {
+      "status": "PASS",
+      "details": ""
+    },
+    "report_chapter_1_6": {
+      "status": "PASS",
+      "details": ""
+    },
+    "demo_source": {
+      "status": "PASS",
+      "details": ""
+    }
+  }
+}

@@ -1,0 +1,4 @@
+path,label,class_id,prediction,correct,confidence,top3
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_62.jpg,mango,5,orange,False,0.24022737,"[{""label"": ""orange"", ""score"": 0.240227}, {""label"": ""carrot"", ""score"": 0.182039}, {""label"": ""watermelon"", ""score"": 0.160194}]"
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_68.jpg,mango,5,orange,False,0.6239763,"[{""label"": ""orange"", ""score"": 0.623976}, {""label"": ""mango"", ""score"": 0.131238}, {""label"": ""potato"", ""score"": 0.115959}]"
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_6.jpg,tomato,8,bell pepper,False,0.6950188,"[{""label"": ""bell pepper"", ""score"": 0.695019}, {""label"": ""tomato"", ""score"": 0.229387}, {""label"": ""apple"", ""score"": 0.042656}]"

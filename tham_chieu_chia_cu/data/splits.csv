@@ -1,0 +1,780 @@
+path,label,source_split,sha256,split,class_id
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_10.jpg,apple,train,997ad176f04aac1bfac763ab65b67291d290e3b948b232b9223e3d0f14210825,test,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_25.jpg,apple,train,5e7409fd651e3aa110ff6083abba06641c0419c89936116e59e18e28867a1349,test,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_28.jpg,apple,train,68d9ce70b7e98fd8960c2d6817efa02279e9afdfbf35615a9fbaf80971da995f,test,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_44.jpg,apple,train,ee4f7f696e087f981ebe9d75a271df195bbd5e4d89a4a54a754f63a6046cd671,test,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_48.jpg,apple,train,dbb5821d752e6ab45e3ed546778ca677fa17279350c379aa91dbb422a9df18f4,test,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_52.jpg,apple,train,aaeb6b0ec32a9490ebba5a9a09cb144bfa43ae078435d803f7b147a6fc554517,test,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_58.jpg,apple,train,274620fc7a2407c2dac706a646a4ce141ed651f22a6c97d818818b87fc1e27c5,test,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_81.png,apple,train,a7f7faf1b92c4813842e6a8204e652aa07fa2ff6c0ec6c4407780ac8855c7ff8,test,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_90.jpg,apple,train,cbfa6ecc958705f5e7f09b5c19b16b9fc0142e7db7ffeb0f916c1e244b0a4276,test,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_92.png,apple,train,f3d11d4e4c5b6918d423a3d8aab00cef1daac73736fbadcf1590b79c46adf708,test,0
+C:\Users\BINH AN\Downloads\archive\validation\apple\Image_4.jpg,apple,validation,d7d24bd56a087d00518d07b3f0cb71eda81d24f5a00d5a54f35d9e4b80b332f9,test,0
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_1.jpg,banana,train,2ef89fec49edf8b45c89ed326998e8145c62bb5c885f8497a167e8eeb313f41d,test,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_16.jpg,banana,train,54bb455980c5d03597f9e3548279855221cc79cb76ecf84f60ac701961873d6b,test,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_31.jpg,banana,train,6d589d710e27a70e5b7bcef40a45f801fedd10c467a0c957d89362eef3c074cd,test,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_47.jpg,banana,train,25be88a780bb5a1fa48d810c53136d135b32d765718e3de6ed3355fee6ab19e0,test,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_61.png,banana,train,fce1556b38e89ff469db67fe9de5699e1db6b1d33c45782c137a7b3bb073d008,test,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_64.jpg,banana,train,c06798168799d0b79c69bcb1d6f5097d00f1d1807ca0e4f37e1bc83d6ae45637,test,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_75.jpg,banana,train,b3487d792e196506357df2b810144dccd7c05383982cf6f10aaf5da2df462aea,test,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_82.jpg,banana,train,cf9f1be0a95fb4d3e5b73bc7609831b69de91c8786dcb20a2b784905a9db3bd1,test,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_83.png,banana,train,aa4763f650b01eb4871c97e1eed90f0a35aa66e301bdd474afdde81b66fa72a0,test,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_90.jpg,banana,train,bd46bc62e2739f9b4d84a07ba7ee5247d9ce15870752dad35d8beb8b365f6d6a,test,1
+C:\Users\BINH AN\Downloads\archive\validation\banana\Image_8.jpg,banana,validation,1034623c95f079f0d7b08eab10379e283a7a4f209dc51c978aec41fa1542eb63,test,1
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_13.jpg,bell pepper,train,094a9207ecd47723394a82e39fe10216b4b64f035bccc0a6f0667d02c3cdd2ed,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_21.jpg,bell pepper,train,210b1cfef3275b8336e45a9531b198ba594d698095ade051a2304e7a1b937abe,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_34.jpg,bell pepper,train,6c94b03d27ebc7639363300d3fe79ac9fb487f7b4154a2a140df280c48e8af7c,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_35.jpg,bell pepper,train,efb92c2e8e5c0d70c2813691e5340283ebb5eeb0e325c11ef957ef98fdc12f30,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_36.jpg,bell pepper,train,e591c0de26d7c4c04f6db18b7a21205b6407ecb0d6a673086908cfb69b98da37,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_43.jpg,bell pepper,train,b1cc98f16272e7c2c7f54d52220639ea8b2aee69085e6baedcf9b48319e20bed,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_49.jpg,bell pepper,train,fc511021647e8086247baf4f14eee86db1ce890bab838c6566287aeea4a6d100,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_5.jpg,bell pepper,train,b1f90c2de08dbf26154c5051f3ea887d8f1275498df05a3d886fc2e90cfcc5f3,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_51.jpg,bell pepper,train,8f57c0000f2b617bfcc8b052f889217119c6e68792e4d53347c458ad2560335a,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_66.jpg,bell pepper,train,63cb4847acaca9610f8e063ede0859eeaabe2421fbb8dcb626b7e91053eb5d42,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_7.jpg,bell pepper,train,2c9da6030c3dad2ebe8a04ee4d74fa34e818f99e65118a31bc22b245dad84b45,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_8.jpg,bell pepper,train,46e683e041001ae5ba929f922a16d46f9e253ee948d1d56c67c6a301ad441076,test,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_82.jpg,bell pepper,train,434c550779b427c3783fae19300fe184d0e9a0acb66da88e38aa3cc1699d26d6,test,2
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_1.jpg,carrot,train,eba5dfdebec4af7f386e6ce2b297dd39d5418a9797300ac14d4e2426fe6cd0e8,test,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_14.jpeg,carrot,train,6aa8dc8b8f78f612642a6617c64f57d6b9e9d9996dfb8e835ad14d4adac42471,test,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_35.jpg,carrot,train,4feb043daa35522d0eb4f6519e689f23537b4de4d0f537482d42cd425e18b759,test,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_51.jpg,carrot,train,cceda112eb6097645d3c6a1de4f2dcd38951cd2a7f458b5ce93de615c1158acc,test,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_56.jpg,carrot,train,b7efa6d83534ab7dae965f1d954b577b13aa16ab9258d232b0e710e781e43e22,test,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_58.jpg,carrot,train,cbb172fb58cdd208d2eccff8744549451ad3e0e5d811811e8ac6031dd2b7a3ae,test,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_65.jpg,carrot,train,f705606cd6b8a1bfd87ca3c65e88726261d9ce9c20a55f4837903e4bcc647472,test,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_67.jpg,carrot,train,050432cf90f73307204334abb3eb4c19ec6f8af00e43e0020739cafe1d13ef42,test,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_76.jpg,carrot,train,1497b4deb24e3b5eb60f03c3438edcda5e5a4d574f62926e4d08f77aed1b0301,test,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_84.jpg,carrot,train,053d051ab0e68604f0f593d07a06a380e4facf3bd7507db9a72e79506de8824d,test,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_90.jpg,carrot,train,7e7144ada8e80efdf0101cad5b6c6042f241976b422d0dc93b5cd64aebed91ef,test,3
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_13.JPG,cucumber,train,2612c301f2aca1de53dcd2d0787ec748c26e9ff5b25ce195f9f54bd39d53b1e2,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_3.jpg,cucumber,train,b879fdd22125bb54bd11cabee8cdf8d423d107b1fa2aa7423249a7b7f31b6546,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_35.jpg,cucumber,train,edd68771f75f120a13f4563fd25352c5482542fa241abd9f57749cba59d19103,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_36.jpeg,cucumber,train,407fc3ccfa68ff990cc680a23e845fe0decba018b1d2625f89fa75ad924e658a,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_4.jpg,cucumber,train,8aaeddd90a653c7faa00fa920bd8acfb6b3b99294a499a75836e5c5b0d641394,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_41.png,cucumber,train,f35f45181515020daa546fe2da4bd287788a867370275eb968e74b241692318f,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_48.jpg,cucumber,train,bc26209824f2523b61efe481e6effcb9eaa0913819d3f1ff47bb6e0b11d7b2c7,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_5.jpg,cucumber,train,6bd63395781e113292ce40e6812170d8335c3ab6e8302254be5f6185a6491ee1,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_57.jpg,cucumber,train,8c6efb6c83be964fb10c4a12a1a279f8e03bec95ab035defe3d8d4ff0709d703,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_68.jpg,cucumber,train,cb5259c81aa8c82b7d64188ab3475cf1addbb1119abac37df385f02382ecb1d2,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_87.jpg,cucumber,train,516c5fffb7fdb0c99b591b2dfe3d4b4a9ee96bd3b21a26ef7062fc4f8b381f1b,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_88.jpg,cucumber,train,b810b22758fd27b69114625b85117e2773d5b4a2b495ea641fe74972d7810132,test,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_92.JPG,cucumber,train,97f76d1a8b29369e45a54b2d7b3cec08bd4bff868cfec7cbbd6b3f0932a38a1e,test,4
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_13.jpg,mango,train,17a46616ca3558057191f8d09f6ba8d9cd0ac3b90bb348e212fa75f19ed7bf5d,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_14.jpg,mango,train,7b6ad46024c71ffc7879a91a7329386b2462e4381be5cda5fc21346f66b31679,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_22.jpg,mango,train,f0df73132c1475b4bb1ae883375a0682ec271d217b4a12a81db328fb71eb647e,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_23.png,mango,train,ec81d24a889f0c652fc10e1eebc46da73d331ca35aee05ccaeceb43634960757,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_24.jpg,mango,train,e4eac1a10eb215817a0660eb19fd174aa7149b2e0c4b71f167c5b1395363aa3a,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_26.jpg,mango,train,25d29c870eb3385cc6dbf6b72cc8709a76ba636e0c3ff9f8b33fe283c030e926,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_36.jpg,mango,train,7d67df90734fd950d85aab2a323133f0ccb9bd13a7c7bec3a3c0ef4ec38c2a93,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_6.jpg,mango,train,60827b2f7c464c89d704effb620d23da736456003cd05d707d261eb01fffc2f6,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_61.jpg,mango,train,2657019d539560cd58ce2a3c40b61daf26a9c00497bab8843c629e17f66fb75d,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_64.jpg,mango,train,a89ed3a03ac93e2d5581417f29a43964ec0b4c9315f61e6309af157b89314f3e,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_8.jpg,mango,train,fc595c4fb08f79e2feaa3c7941ab6f495f91ad1e0d58009f5949b8bb2d616b1c,test,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_85.jpg,mango,train,fb764b8432d5c37feb38fba60e110f8ffdf9ba545ba1c9cb800003b6dbb6b380,test,5
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_1.png,orange,train,506e9c1151e4e13de9f18f84e3e9f1444e57f224bae639d40e8b8376beeae31c,test,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_19.jpg,orange,train,df599ae0c2b77ac1148e399a3051f5658f9d858a039f3d28a32f9014d35786b6,test,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_25.jpg,orange,train,88cc449a02b3727cc9d191449d5a5aa833be12d9275032ad2322c2f5c0758f00,test,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_26.jpg,orange,train,bce731ca3e79caf4e3c0ab2a9f30f9aa71486513d7e4fa93f80536fc46813c70,test,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_39.jpeg,orange,train,1c4f24980ed8ab8d2703192033732c1cae2b045696c89ad529015a0af0bc4480,test,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_43.jpg,orange,train,d9f2d1ffb3923a98062ae2b3caf55041d777bd92811f81cd930810732817aa0b,test,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_77.jpg,orange,train,32c5b5ffb77ebd93563c07984c7860460122a94109b0d9265fc3c8b7ae6ee9e8,test,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_79.jpg,orange,train,aae38d254746564b8a636156ff61301d24b82ddd43193e93ece2aba5a735b29c,test,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_87.jpg,orange,train,76142753fb75cd19217066f2bcc32cec6e07dbcd9b7505699dabf3f3d80df272,test,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_9.jpg,orange,train,81587043aa557b6611f3792e6fbe72a28b78d10c8b1d6b6ba2d43c0f7ed7e6a9,test,6
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_23.jpg,potato,train,fedd057baf16e291b1333edaffefca18cad2f620b7c631856f9abceec0d095d7,test,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_28.jpg,potato,train,b097b5accfa70c2344c17898826a0aa8678aee6bdd3d24f0d178503c7d4839c9,test,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_33.jpg,potato,train,5b698b4a060bc3d2fcefb13420e692095a0fd53e82ed24709bf9ab54f03e3275,test,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_34.jpg,potato,train,75cb0f5d7015fe116bcfec35bec3f0b563c65e325c8a317a5a6472ff1dc4dac4,test,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_68.jpg,potato,train,d56226d653b05728f7c2b31512f45e7bbb2a67a1227ad9494392841863b5cea2,test,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_76.jpg,potato,train,5c34d66757baa98e5099a89ee692a90171ff7d76a9f31fcc89567c57322ac411,test,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_82.jpg,potato,train,94951e36b5fc8470d6bee5c1f4db5dea3881cf5d7543fce59fe6f59f56db5c22,test,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_83.jpg,potato,train,998470e3782fbd0f4c576f109271ba5782baf600ab0252f76ca867f7ba3f5998,test,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_90.png,potato,train,7df04fb59cf8665e575ac3d212d89f44b87515f57420e37a1591f952129caff2,test,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_94.jpg,potato,train,159245b0c0c555f0b8b4dcd419549e0f62752a91ab90f7fb1a3c546c759257b7,test,7
+C:\Users\BINH AN\Downloads\archive\validation\potato\Image_8.jpg,potato,validation,92b23aaaf5b33a5535e45443d437fc4b1967a3e26a8be68804fe75ca069af85b,test,7
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_100.jpg,tomato,train,ced874b8d87e6a33742b6d23ae12b9713294575af2d0895f43d3702b70ccd47e,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_11.jpg,tomato,train,aac483d4e32a4af80a280baeddd2e2ee12e77af108114559f8b3529eee3dc4de,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_20.jpg,tomato,train,3d0cbf9f08bf2d4fac4b9fae8e438f92665ed330e51a0b306feb8db60280070b,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_26.jpg,tomato,train,2ed5d19a4f73db152a321ecd86e86846a01566748f4d52cd7196c9abb2b0ee68,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_38.jpg,tomato,train,385aafe94256a3d46f257e6354aed63ed71dce4ad0cd2164d8086a4688243eed,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_63.jpg,tomato,train,2ab07656f2b87511ad3910b00b0f9f987f344e10b8b96e7bb4b1d9172de4814e,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_69.jpg,tomato,train,b9765670e35c9eb6e1740f35720adf75b73bff061b441e62fb1b5fa4c914a92a,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_72.jpg,tomato,train,8a0b2f5ceea36063e74876961d18db5d29b9c3a9e7f28f52e775e697d69ba7ba,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_76.jpg,tomato,train,75c02f9a7d31da46e0e4fea5efcdaa7ac5cc9f98aff1fe250d4cca868d4b428f,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_79.jpg,tomato,train,e5171b68ad0c716f8a55782355c6ef8897b93e7b945ff42f6f6f6a39a48e5fae,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_80.png,tomato,train,f7ae8293ff45fe35a058bc250684ae9358fdfbd84b1af0f9433b3189f94a2351,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_83.jpg,tomato,train,ff72c75d77753c62d134c1f22ba3e1d355502fe51d6808942da6ab472d0fecaf,test,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_93.jpg,tomato,train,9a9930054adbb94dba99004f99602d01fa852c25a6eacab34324dca3ab63eb56,test,8
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_1.jpg,watermelon,train,771c3e8a3dc920ecbc38148df35db5b50b22cc06d2e90262883a94ab321540cb,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_15.jpg,watermelon,train,556364c7de58d683227a721d3c69499ef5154c9af4496ab29c1290f577be5826,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_26.jpg,watermelon,train,578b1bd6589191666ae8351919ae499f8f7af5792894a13f66ea48315098f70b,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_29.jpg,watermelon,train,20cf39ae176179ea33c77922779869702f8bda98f416aad1a11f07d398f3ca7d,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_38.jpg,watermelon,train,89de385b1831e06a8e5320533c16673beee115f0f9c7f2ad1a3520e54bd10018,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_40.jpg,watermelon,train,733dfb969e166adf06405a5c415dcfc3750a43e65fbe62c35af4358f5ab057d3,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_57.jpg,watermelon,train,8e10c3ead9d822d3a3692cee136fc5ef3f329cc8dcd552a5c2aeb8c066c66aa2,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_61.jpg,watermelon,train,eff21741e5903497c899504d4324a6f496eb6f975e9961865c20447537b2c726,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_63.jpg,watermelon,train,9b5c18780cfee92380b0a9f7ebc880c2272647830c0623402d3830217e784c2d,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_70.jpg,watermelon,train,83c3c123289d3016942a129dce77c613bfa402d30c06f183ad4cf1625a87a6fc,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_91.jpg,watermelon,train,db623b31fae195057d7336d0746568200afc64149e9bc592bed433ce3bf622ff,test,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_95.jpg,watermelon,train,55baa93ba5e2dc070c0a650d416c67cd344d4589efb3f3a9c15817fcdedc5b79,test,9
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_1.jpg,apple,train,59dab2317abd825ec92ae6554070ccb335a3b3bcece7517a205f2424d82220f7,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_17.jpg,apple,train,112b0ff32f3b0755b1d15030bf396dafd3536bcbd503d08b1b829145cdc39a62,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_18.jpg,apple,train,00fc9058787748dd3225041d7d3e29bd7ae2047456130b1c44eafa86b28ff073,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_19.jpg,apple,train,c5f69c4f9e183ff1e2cd187cc782d4a399683d2dbacd3af2362eb2610693480d,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_2.jpg,apple,train,17b2e91555166bb1d0f7cdaec880feab4069da3eccc68a99d8c51abd3b901d7a,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_20.jpg,apple,train,545c619c5921af9dec13ab165e7d5601ee7fa57fce7ecd9505e6681cf28f9ee5,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_21.jpg,apple,train,e626e2d03238a425fcc6da14103231e7d97723b6e13b6359b68376184424a5c0,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_23.jpg,apple,train,833d96e8da0da279d0f6aa191ff7297ebabf1cd39b99f5c18dc99ce11a181dd5,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_24.jpg,apple,train,d70750b8d99135af831a98330f64f2e4ec66a8f2049f905953d717ee859908ef,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_26.jpg,apple,train,b86f198349c8ce720676aa267cbb6d0dbb0fdffc87b658b6170e5a67d1f1ede8,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_27.jpg,apple,train,3c1d8aa01208547aed62eb4c7d5d838e5c1f72bf9fec4d5ce5fd40540fe42c87,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_3.jpg,apple,train,45463fa1f0bc419c64b66838f70c66afc5097eaa83b16f573acb712e8ab2e49a,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_31.jpg,apple,train,48d614547b4bc9173be70c239e31dac99219ce1aa4bab26f20aeb9390b8ca42f,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_32.jpg,apple,train,58e703a6e73b22b42f51140e34813141eecb403b372a2054520777d77c964d02,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_33.jpg,apple,train,1175d53ce49b7ee6286552b3f6d64adeb6e0eaa1dde0922ab693bd3dc459487e,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_34.jpg,apple,train,c1e1aa96a23a32adda47d00248bca584e78f742a601d2888419e9199747bcd2c,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_37.jpg,apple,train,40bb08d5b328142aa96e1e128ff343cbe433afef92c10cf38013c317b79e7b65,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_40.jpg,apple,train,52961d96ad10d359195ace7de98a3382551e912d074e5323a31b18e4cce153b6,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_41.jpg,apple,train,2e648b3556a4b4736eac3898c2d8a55469cb95e0f3a886eb8b87f65675bc6054,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_42.jpg,apple,train,fd848af9db5cacd9c28516a9295248edeed5fbc8b2940141a41ed08e40ce402f,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_43.jpg,apple,train,00e97f44406f6d7dd2737567ac05cbc60f57a41f4f818bed7bab7017fc969c54,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_45.jpg,apple,train,3ae526b63830316379223325dc44d442b76ed43055e47599e9884ee3a2fecc9b,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_47.jpg,apple,train,dc1c866a02b9d381990e8485f7faa21e4ba865391c69ea3b6100b9588e323fff,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_49.jpg,apple,train,04203347090fdc739ea20d6bc1c980332cd3de9e1af7614e8c5739b300b015c6,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_5.JPG,apple,train,902c0300ffe6e2ba09007cfb6bf76c8e2a8c2a03510b63b020cdbb5c27df8953,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_50.jpg,apple,train,1172ee4de2dcec9d1f1e43d9c80d99df19b876f2325d082f6f132bacdf3259bd,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_51.jpg,apple,train,df5c853bc14e2a263b5022169aedccaec96bf83f319cb4f924005d36f3b11781,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_53.png,apple,train,0ebf5f832f71018499f3b3435a4c5de7c128ea30d7e6479e5d4587b5c9e3d628,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_54.jpg,apple,train,754b476f43992d55d505d25dc8a4e1b25570012474fd50b0cf5fee18158b46e3,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_55.jpg,apple,train,7d3e30bda8fdb79e023d912b556fa41d669a8537f1b2e05b8f913c371b0702a5,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_56.jpg,apple,train,d07644b9ef2290f9933b7b56380b49699bb4a7bc0a74069a8dfe08470593fa64,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_57.jpg,apple,train,42975e856a938a09acda009ac90413f6ea6edfbd2f543af4db8a99ce05475141,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_59.png,apple,train,582bb48e39ed4626179ca51e91845c57c89ddd9e14189831500d1aecc14287c1,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_6.jpg,apple,train,d81af6ee6b987ca38d89611b49e10adc29430c2e06117109123e3606c29f03be,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_60.jpg,apple,train,f88f4a27ed26a2769ffd25ec2a3ca24ee3223677050f3ae243e8575ebe6568c9,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_61.jpg,apple,train,c14e9ab34ba0dc5dfcf29442ce1af992827a15da1c3105c3dfbfaf78ad4758f6,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_63.jpg,apple,train,31d7ad6ccc15c0ac9354b7822e10ee2da62e4f691a1d2a2b92c7d4bfa893ae59,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_64.jpg,apple,train,8d2c40fc2f50d7472b3595acf131bd973e8f7343a825cb67eb61d0f17ee6ed19,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_68.jpg,apple,train,0407ff4cba80018a9a53b05ecac92002df33497efd7e15c5521adef059dcb49c,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_69.jpg,apple,train,d626bbbc60a2ddcb67fa0499d0ad972c0b9a572c6f772c7baf96540d5c42344e,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_7.jpg,apple,train,e01785805865a8643806f3a5cfe91ae8039c11dda0dc05e0e413448a526fd1c5,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_71.png,apple,train,2a546389e41d4bedf3666773a01ec7b6742c1c206f4cc018d01ce7ef1fb4f3b9,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_76.png,apple,train,edd87e6720f49020a884c21829e3ded20fff736e203de6fb80b2d8011f15d24b,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_78.jpg,apple,train,85676994b0e21dc2050e172ee2073626c6c568f1d2b93999a812278164bb9545,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_80.jpg,apple,train,a63c5655ba5e5a9eb3ec7fd3d46264c1ebf272b26a727263c86dedffe0de667c,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_82.jpg,apple,train,c21a6288746a0d376823c7e8188c40c8e344406c626002ed592fbb15bb5167b2,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_86.jpg,apple,train,abdaf9fce873cd0c88b0e62cfe91cf375bba384864938bd2b4e269833853e4c9,train,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_9.jpg,apple,train,b0d40716201abebb86bcd49ad9d3ffc99bf64ce1ca8acd29166d8b194e281ed0,train,0
+C:\Users\BINH AN\Downloads\archive\validation\apple\Image_5.jpg,apple,validation,d6c0ea2d77e4172399d8ca9d349206a4593d69b651c9b3b0370e4946810da207,train,0
+C:\Users\BINH AN\Downloads\archive\validation\apple\Image_9.jpg,apple,validation,755639d27c1b68a78d6ba028d4afeb9a5ebe95cdeffc968b5e60608ca81b9424,train,0
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_100.jpg,banana,train,e74b8614412260f7424010025dc4ed58b9f78f382a89da00b52b45015435daab,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_11.png,banana,train,71ac3b816d6256f73476bed001231b9938ba7c7dd131613538a94c06a1bb3a58,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_13.jpg,banana,train,eb79da05d653570e96fbcc3e97f6f84ca9fe7bc9778d0dbe242ef71cab11ef92,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_14.jpg,banana,train,be5a2513960f8528c87212e745d3fc58dff7e7e70c27152e17627a62556fed2a,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_15.jpg,banana,train,13d9f3bd65b758035940faa2b480eb08d33b620dec45a09a05ea97b50db9694e,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_24.jpg,banana,train,006a821794a918a662a6124033e1ced65894e276fc8f6acc1e3c3c6056cdcc21,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_27.jpg,banana,train,0f82d890ff5952a3db1f34854e396cf8339b79ee7c0878af67147a254be36d64,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_28.jpg,banana,train,6886453e5780d2f7639a6616576387d1900e3b82375e47d59269b95e59a9224c,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_3.jpg,banana,train,4da1fe66355977a028397715debc9513402df1883839801488bec05a2102d6e4,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_32.jpg,banana,train,f6bb5814cb9d21ce9788c3ad1588541225abc697de4aa91641ed38b8706a1100,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_37.jpg,banana,train,aa997645989898e6efd7c422104cf8743d9516b8dc9647ff83697aa930bf3de5,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_4.jpg,banana,train,51d92ad10d98be417a7f036cabd6d8d9e9127cad0fa92b26fa4b62214bbedc61,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_40.jpg,banana,train,497c5634b273b4fb8b6b1771680407e35293a90a56b36cc55feb6b05241bf4bd,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_41.jpg,banana,train,6909e161a3081ade71a9b533740539bbeb376054734bbd9fde4e46f64b74ebe8,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_42.jpg,banana,train,5331bba324690d07a0669453785797a5ec4c4d427509008536bee1d0e9ed013e,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_43.png,banana,train,f25ed6ac02f12b67ee8e49c4eda52049847e7d6e6277602b50510fd31e5d4b59,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_44.jpg,banana,train,6d24e3937d0cfea8165fc9ca66391bf057cedbe3e8217a82950ee66da050b8f8,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_48.png,banana,train,04896d177dcda59d79ab93b1ea5d1cb4903a7cdd6c88ac9758b2c6d948dcc462,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_49.jpg,banana,train,f3e93cd631482eb1ca6574a791386479e382852f6d2a5286c0d184a25b4789f3,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_50.jpg,banana,train,05ca26e5db8a787d57c137cbd9602ea8a304fb2fdf6de0e5e007fae9727ef456,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_51.jpeg,banana,train,3a3c6f003f0b8a377346e25ee4f21d4b9e88fe39a8af9ddd28de9d43bb371dff,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_52.jpg,banana,train,8f9bf39aa0a7abb54343c9009b845fbd50dc8eb64cf496e570f17104163a0fac,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_53.png,banana,train,66133c4e28d55c9894d2f259a3a414bfd5d5a82c532b544484e2351046a3fd8d,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_54.jpg,banana,train,9033d0d886fd0eb1727a63f0edbb34a5a7184d670e63a9fc192cd7ecfed40590,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_55.jpg,banana,train,69c6faeaa33c76f44132becf2127876074ed91bf13865b23649b0bc7e7b02eed,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_56.jpg,banana,train,e4538265990b908eaac93d6210406f5d707d1d17c5a5f97c7f485b8e35d56e35,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_57.jpg,banana,train,724cb8d29bbbd25c1878eba4f00bf92a38dff06a5e32eab231efd78db21f25f2,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_58.png,banana,train,e30bff87f0eb2290661b1d83b447267eba0d255ac307c646d5aed56deee53294,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_59.jpg,banana,train,a9ba3da2ee998d82175ebff0130c34331a46a0ca8162db82e474128d5e71a28e,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_62.jpg,banana,train,6dd93ccb935d1c78159714f86dc53052c2f3641a91083bd0a75e566a8bd1d0d2,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_63.jpg,banana,train,44b17cd9d52dc7ea8c21741e89a31e998d8a075ece627e9941be4478f147ed09,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_66.jpg,banana,train,162708103009b69044d624e3d3503f6333f23528aec1ebd207f8a66090defc2b,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_67.jpg,banana,train,f77a870d1665c541eeb1e6ba53986cbc3610dcf454403e87594e52e49121af16,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_69.jpg,banana,train,1693effe0f9aac6d7237135c3b41c40f99d37049a240de919980e6f2b398d5a1,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_71.jpg,banana,train,fb55720b960b4a8253b0e1562e8fb38d9ec3b4c035b86514c9b226a20fe69732,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_72.jpg,banana,train,eaa54609998e7a4a2577cffb240704c75ce0125947460c230019eed11e36093b,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_73.jpg,banana,train,0a30b4b9ced96c86fd1924cecb008f84ff415d0881f6d76a576f5fbf8a65b327,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_76.jpg,banana,train,87f3e245c506b387913aa901ff28257b0ce45cec77f014beb4781e327871f17d,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_77.jpg,banana,train,a5eb13aa5a5934ea066223914c0273b87ed71d587f07fd51880ed768500f3236,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_79.jpg,banana,train,ea98c1bb25950894e693d38a1f1471bd328f5cc3fd4dc420103b2fab9be1cfec,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_80.png,banana,train,21f854283473fd03396cc9930e5235d7dcc377270869d3a62153d2f8eded33a2,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_81.jpeg,banana,train,d2ab2f649d251122a537b6c40278126e0b1178b6636e5fd294893b63643baf74,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_85.jpg,banana,train,5577e114562c9edcb2defd6b4a22b4089e0da33aca6d41182d88dba1ad12eb11,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_86.jpg,banana,train,98ed0dc075c8c176ac78df3b38e5f4f6999339e2e2fc6063bc93a47be8bd9753,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_88.png,banana,train,e4aac2696a7febb05701d020ab1fb0eba08b7a7d4d3f389cda96b4fd3a498181,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_89.jpg,banana,train,39ce7044856a4e6d2b48f274b97ea8c205ccf811a4828795f75bc877ce8926b9,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_9.jpg,banana,train,2a2f62d387348a68c0e9ccfe7a3f72636019067655ffd50bc3962a0712cb9504,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_91.jpg,banana,train,340a79520c0af7b1c96153d6fcf55c95267882429a5159214585cdeab7cbbf77,train,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_92.jpg,banana,train,9c6fa185df973555f055cf865dc198e75bba3d92b3501e0de66b03ffca96f4ca,train,1
+C:\Users\BINH AN\Downloads\archive\validation\banana\Image_2.jpg,banana,validation,4c46d7e313b44f93a94c01b604ac7e42aae72d9eb0aada8394fb5a1ca18e36a2,train,1
+C:\Users\BINH AN\Downloads\archive\validation\banana\Image_9.jpg,banana,validation,3772791b44eb28c8a00371a74ed8ab8b2725cf68d2935144ff318d3713b22b0b,train,1
+C:\Users\BINH AN\Downloads\archive\test\bell pepper\Image_3.jpeg,bell pepper,test,85e90dcaa1f650b8dab92c71200c0857aca0d2bfe0f6eabff863f4aa50735475,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_10.jpg,bell pepper,train,fd5264fff89821fa4c044abc107b05df428c12d0763a13902f645166a6f05b1a,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_100.jpg,bell pepper,train,d77144984539f6a5f69ecf6404eaa3d91789b1c95672962c70f612f0f22a7b44,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_11.jpg,bell pepper,train,c07431de42ea1dde4fbf0d0be74c2957df7dff1f6894f7a07d902c0c32cfe007,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_12.jpg,bell pepper,train,0e474035ac8346ddaa426b70e2df029f8748fbcb8598c4a4ca5312b518cb6d3d,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_14.jpg,bell pepper,train,e966963d6805ac38acbdfcffdd4ce7c6b2f4bc52902dd0d317f386dd166aa26c,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_15.jpg,bell pepper,train,2848cd652a00a9d501d512ac6dfacbb7c7fcdf79edac6fb8e7d8884ba173b7ad,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_16.jpg,bell pepper,train,60433076b543782ebeef160077d311c789e411dff1b386229b30f7166d9949b5,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_19.jpg,bell pepper,train,639bb2306fe42ed1dc784c75adc3a4de6b49f3e5cc2300005c8f348cce48308a,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_2.jpg,bell pepper,train,528c15b0b2dcccc470384a9b282121f23f4b0417f09138fcf71c06efc1cf04f0,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_20.jpg,bell pepper,train,7ef38a4cd294c6a4a2eb8dcea9848734b8e143e6bba3c7a8893cf1696260a5c0,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_22.jpg,bell pepper,train,1cbcda69263415b9cba2b347c4da505f81cb935c8c642409636e53cbd3f863b6,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_24.jpg,bell pepper,train,a2d990f379a4c3f5dc0e4d9f42a746e3a7bf69fd52700bb878ab93930f112f81,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_25.jpg,bell pepper,train,0a4e06a830376f7df7143c151b15bfc83e37ee97d88fd139371f7891531c2257,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_26.jpg,bell pepper,train,f1e6f777d08c229f7ac9182f05ccd0a33757b026b4e551f0fd3adc611f4de25b,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_27.jpg,bell pepper,train,51b0ca97183791a3be42c353657d7f9b6082d94e3fedf9ab1685da63f9dd80d3,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_28.jpg,bell pepper,train,ac8af3cd2e522ad6771d3202a6221645d0bdca0f32bf0ab3e655e3e4efc91286,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_29.jpg,bell pepper,train,018d3fd73925bd286820451bc6b3c9d87b4167797963cb4ff3426f68596a51b3,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_3.jpeg,bell pepper,train,0d92a85178aec0a5caf02926444de5b032ea9024af585328d30e685cf0eeb956,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_30.jpg,bell pepper,train,d6217625d45f6b2c321d590870172826f86a21f59d3f998b410cd233a8410912,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_31.jpeg,bell pepper,train,923f4aef31af50219b3a0456fb0f303b13f3b79566031470f1735e692d8e7a4a,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_32.JPG,bell pepper,train,ff8b1d703ae9d5e9780d5f11ddeea3a65101c35eff3efe4e3ced02eb77a08783,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_33.jpg,bell pepper,train,db7541575baeb93ba0e6e6a718d47363c4ac468d20594d07313930a8cc445f14,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_38.jpg,bell pepper,train,7a024381ff058b2b057e8af44ef016dcf22dbc15e6491108f952fad7172d3b60,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_40.jpg,bell pepper,train,dca61bd6cdeb66388ca00027ccceccc13ac0e022954ffb9c74535d026e9c2495,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_41.png,bell pepper,train,dc11e47b0d5dc34c8edde5f9a023a9e4dfe50901f8927967b87c26c53beae572,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_42.jpg,bell pepper,train,11c0c237e11f55b0872dc5233ce49208efa878144f8721acc50c0642d9ce7637,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_44.jpg,bell pepper,train,2773617e3960f133139af635db3c0880de228b5df1fca91fbcc50771fa7ef0fa,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_45.jpg,bell pepper,train,0c5141aaa17e17b803ce9fb4a828ba67bad3c5dcc7b391e03ddc0c92fa122c22,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_46.png,bell pepper,train,b62434ff6c8511768b8f9fbd0a76a193e908c57d447b5c0a17f01908aa8bcb41,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_47.png,bell pepper,train,86c422d733914232c92348334e4faa55e7d139abbf8b74f152c6524bd9ae5c99,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_48.png,bell pepper,train,a17ca53122c7197712915e65b9e288841dc214f80603eab0d0d95559ec6fb77c,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_52.jpg,bell pepper,train,06b23e973cabfb3148e39fa2170a15c868f9dd7d0112090c65326dbb163627f1,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_53.jpg,bell pepper,train,57346936ecd63882d4fede72275f67452e0e7e23b2741b34190fe0acfe9f4e2e,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_54.jpg,bell pepper,train,52390a8bad43488489e73070ad70f46577964b65774bb24124b3cdde99005f90,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_55.jpg,bell pepper,train,58561fdb3bb081995b7b11a4ac6c7bdfb35e8e38f716c5dff2d00c65aaf66fcb,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_56.jpg,bell pepper,train,b16f5b3c70cb099401c06f3cf26a209ecde76772a669da7c236b39e330108a5e,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_57.jpg,bell pepper,train,38965128b877c8fc05b12a1ec44039d0e2360f8d8152e941c20296c01e5e7580,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_6.jpg,bell pepper,train,32720448df55a03c21f6c13fd6479eb533ca67e6292e5f9379070e5f632a3ca9,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_60.jpg,bell pepper,train,ce575b3e67b9f0fed860b6ab4e6c3143afeedcdf61e4556fa32bb61514409978,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_61.jpg,bell pepper,train,d5edbe7e3822573b0329f5443ee42b14f1ec951ff5f5dfbb31db506612b3994e,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_62.jpg,bell pepper,train,e6c356cf88e06da267aa63274f79168d01cf2d60ce4895551fee7b5e3de67bb4,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_63.jpg,bell pepper,train,5e911db7f8708b2efab53264a61d21281c0667d8c2edc572aacde1efee5627d0,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_65.jpg,bell pepper,train,e3718bbaf86979867dce8821aba8af0576bd6818985a3bc016b1e4893236c08b,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_68.jpeg,bell pepper,train,a6b6225e1f1349667aa86f473e3aed3d767a5a9d674efc37918d2d506fdc0c1c,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_69.jpg,bell pepper,train,28c1714ad54080d2dc178e620e04d0d5f469b0e860cfea3a06497cd290b519e0,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_70.jpg,bell pepper,train,1364f45bed4ffb332fe8b4bfbda98507a7c44d7aa093d05037214ffd9c8f800c,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_72.png,bell pepper,train,e4a44f0e05c49c7c3413a5261b9b37628525483d79197f649c3f8b2f8b266900,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_75.jpg,bell pepper,train,b2a0e7f875c5e180b6382896e8f546436e1c5beb9a246eca9b8beb6e6d0395ad,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_76.jpg,bell pepper,train,d88822cd46603a0244fa70d26cf48ff5538af9700ad7fc94dc13069a8b718b99,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_77.jpg,bell pepper,train,d4fe865c34a0460361bd3e7a51d4f70f16612cfbde63972eabde752374d670bd,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_79.JPG,bell pepper,train,3a9b9d8f05c77153731da280cc2b1d371295f84abc7d87ab1bc23e38a03b71c0,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_83.jpg,bell pepper,train,b3b85f17f9cd839a798753373d1f6b9332a1dc75a77f1f028b8d3a8ee3c9f97f,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_84.jpg,bell pepper,train,6c40b58b7123f4aec7bbc264bffb87f0f975650f4d002641def4d1f8a7f6d033,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_88.jpg,bell pepper,train,155a89e702380a8f4a97f01aed4b61946c592e28d0c495e031e438bbd001e50d,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_9.jpg,bell pepper,train,9e7e90f62595f76a615158a229b8e33ffdb2ddfd5526d647af3292868f0dd2a1,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_90.jpg,bell pepper,train,009f972f7cad036d35140996254eca6d3b2e55a29a36b1ade378ee0146202d58,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_93.jpg,bell pepper,train,ecf70c1598cb45dbfdcd3e677e9536d7ce261fe5c96c433b12c42a5af076b821,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_94.jpg,bell pepper,train,104a58a3c126430ec3ea7556de71aba44b5ecf47023ca80e64a951068ab1caa8,train,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_95.jpg,bell pepper,train,7a045f71554a07f257ea763ea7ff153383e3ed5c1110c94838ec45a7e5f20861,train,2
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_10.jpeg,carrot,train,875d905c0e5f97cb0f1a10cadb786cd6259b274fcda0ee41153b4458ab14dfcb,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_100.jpg,carrot,train,53f03119b8f3ccb494422164af3ba8dbc0a0202f68a7cfb9132bebbcb74ebd7a,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_11.jpg,carrot,train,36eb6cfc87a16480bd9b6f52a5e3df84172547cc587ef72ab162cd62c07e4b4e,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_12.jpg,carrot,train,9b5a709014b6eeaafeb52b1a7533aa9886d6c29db33af1e9c8b956819983e56a,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_13.jpg,carrot,train,729a44a3678a9b256618eed004c10732d4ab735be0f1140e515452ce07f73739,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_15.jpg,carrot,train,3fa52002a2bd327fdb67268310081eb1c902c6bedd415bcac8c35c1c228ebd09,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_17.jpeg,carrot,train,a33143ebaa2fc9687c9722defddfab0254c5b68d760351a5ee0517deac834145,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_2.jpg,carrot,train,34672e8ba221bb25a2039882ade54368f3817faecd0f7a531dca3353a45f9618,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_23.jpg,carrot,train,41bc0c9fd8773b78a2a5f4ea8be0e317fb1c4b9e3f0bcc3d72d7a509ef002c9e,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_24.jpg,carrot,train,bc66b23299fc0a438d4f99cafa9de2394083cd445dffc8e30ec9a5055ca9dee9,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_25.jpg,carrot,train,9905f72efff2c16fa05a13e360bb1285128853d09d57568d54e38fb71ea1f8a4,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_26.jpg,carrot,train,3f7fcf0babbf1a215fd190e2f02ef5f37b87db9595ac47bbd076108db2191e92,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_28.jpg,carrot,train,81d3cda5ac98caf4d63e50935e5743d03cfe6b6a1d390abaa6ff45e7e5e78665,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_29.jpg,carrot,train,fdf779556607fe6ade52fa3b45c326c9f23e8a9e068e68f167fbbb92f11cfbcb,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_32.jpg,carrot,train,241ca3a66a695562120eb5b2e70f2d04eddb5369d855dafed69cfc864300d0b6,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_34.jpg,carrot,train,7b710fa8eb878c1d4bceb9cba9332aae00940b90a5f4dd33380c175a9f4bf372,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_36.jpg,carrot,train,0c4b5e8a11ec2f63b15e7cd6be8b5de087b7e0e77b00d4b8bac4dc5cab09f57b,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_37.jpg,carrot,train,455f6387dc6ca4aebe718fc05f4f05d95bfd9c525ec64b8c566ff48f4604c008,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_41.jpg,carrot,train,8dd03fad687ea9d1539bbbb7d168974ee85fb8f7adc449a08ac37d777cef9404,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_42.jpg,carrot,train,25382d8137d021884bc00c61e4ec048003da6a071401b31a186e9aa5ad90d105,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_44.png,carrot,train,d6f0379ed33e32a9e58500c76c36d80fd069502daf25ef3ce46a2aab1602102c,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_46.jpg,carrot,train,c237a4fd827ab540e7dd09a18a3edd408980986d2da3d05f8f38a169b1f7feac,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_49.jpg,carrot,train,5ad47dbe7b659ff605853092db249f53794eb0a89246559bb3669b0c4b7b7991,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_50.jpg,carrot,train,677b9ce7f7c18e2b794d4cec0a628a3d64ffa10650283f662d02261934945acb,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_52.jpg,carrot,train,ec698ec7fe668c6a70485e1788e6518757b7dee62f4383bc49bcb19b96499267,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_53.jpg,carrot,train,9d1358d2d0b36865d4ee1c0b59308bf27046755f776cc16e40d9f11ee74311bc,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_54.jpg,carrot,train,51ead731bd2dcdb1d7db5f998a9c4ec15c15c509d2edb2e66d6ab9a170f920a5,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_57.jpg,carrot,train,818c818b39fcf5eaf18be736389f4276f6679a624c08d66de578789cb235c938,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_59.jpg,carrot,train,0922d41a1a73c4b4b3b49f9d08002dc9fd875577859f0e3b30d8d5c22e25650a,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_6.jpg,carrot,train,046ef5402d141fd81f8f7dec84dd567cf74c00aaa43969c416a24624aa31eb75,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_60.jpg,carrot,train,9929ff0a21ae520163a908513fbaacb3b7a6011bb0189f25596e0315b8299462,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_61.jpg,carrot,train,0014b25de8301836f66af2e6e97b07c96ca34a03a47aa8e4223ef67876c23fef,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_62.png,carrot,train,3d74310389d20b2a9ef391e9049221ccdcc96d422b22de6c368c050f821f83dc,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_66.jpg,carrot,train,a35e810b7b1b7573c106d1e025041c7ebd602e0d11acf8cf1bd5422ce50fd4e4,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_68.png,carrot,train,cab46cf6873492dd1d574ba47a4c1bc4460cfdd9c06241a0e7de4e07d0805e3b,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_69.jpg,carrot,train,ec086aebef388263350cef577157dbdf44117e1765fe97cf9842ed7fe2c3ec7a,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_70.jpg,carrot,train,cd66a19c5538fec67acdc96f3486c27ba72bfa100ef04e1737b5d94212de8acd,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_71.jpg,carrot,train,9b16fdd91ceddcd420f7d4fdc5586848344f381f6c444e4ab69d9258e88ed865,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_73.jpeg,carrot,train,cab05983127b801d34a7ee329b762b915b5dabac44a7662be97add1330485ad1,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_75.jpg,carrot,train,f940404408354b858fa5baba585b5b225ebcb5b44ba2658187dea4107a905076,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_77.jpg,carrot,train,b1062e4f1f7b14c0649530e23a2d2fd0f65aebd94607e0205f61161392f26962,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_78.jpg,carrot,train,204ca4f704725ccc248367e743c667ab80f2853b75912bf9ff422e1c477b12e2,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_79.jpg,carrot,train,470fe3f99e77ca97011296af8ffd084564ef6d07ba2fa203f444cafb62204de3,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_8.JPG,carrot,train,b94ceedc016ef10533c2c25e4146784d1fa60decba5b21d0a979ab78e1efde51,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_80.png,carrot,train,222ccc33167aef48501be0f1254cd87d2107a1a894a7f992d716b45f7f8770e9,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_81.jpg,carrot,train,c2a8a0f633182204750f5baad1ca0030fbab3dfbf03da4b8d896ecffedc47691,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_82.jpg,carrot,train,5398abfda21c0e305c90bda05f7e2205ab827ef1cea6a06ffe4b88edb1102771,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_83.jpg,carrot,train,952e8f7224e83f7c2fff28f08466d467bd5553fa88ad246fe5fab06d79710a71,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_85.jpg,carrot,train,f677d18b427f4f2ea022b43f98853fc2b06437fe9af831e4f84a13c5b7e1c5ff,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_88.jpg,carrot,train,57537032ebce1d207dd9c1374a1ec0e3a885d2d4b64a2b78b04933b1a4fc8e76,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_89.jpg,carrot,train,1b0762a95bde7a387d2a9ddf4e094741c8e15b08e52bb191d70598d5c2ef4710,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_9.jpg,carrot,train,e90708d43f389abbafe591963982ff305e3bf7bedb2b38337150f4b36f3234ec,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_91.jpg,carrot,train,ffc15f91484939d1578ceb47ffd3e740e4420ecb4356150a1145fbc75a04d581,train,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_93.jpg,carrot,train,a1c5e8d0c96005f4c24e860ff44e432fef1c27ab4b6905c85b4b1ae493f727a3,train,3
+C:\Users\BINH AN\Downloads\archive\validation\carrot\Image_4.png,carrot,validation,e3503eb3eddf21a58e8d0d41dbd5ba3f98cd600460d78a5c80fa13953839d72e,train,3
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_1.jpg,cucumber,train,0b795d8c03cc768c9558587f8f7c789e73b96cf9c9cc2e7312a0cd15b36e28bc,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_10.jpg,cucumber,train,c10a019a75121e1f7c97d50112498fd45fde18228fcbcc68f590fa257f5db142,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_100.jpg,cucumber,train,98944fd457d2d1f902beeb584fb70874756ef69e1e9365cd98332c3c2b479d17,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_12.jpg,cucumber,train,f0fa8a0ca379d6b1a11ca1cb53989250f9964369b926070aed8066ecae6bb1fe,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_14.jpg,cucumber,train,dd45202ec3a080e1105f64d3fe1ac159c1eca4551c63eae4d062fbc71ad321e8,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_15.jpg,cucumber,train,053b1b1f34fe20c75d9feb234233c663872cf594077eb7c0d443a28d2d5c53d4,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_16.jpg,cucumber,train,4ca26ca7316c93af78c6b2a0e3486cbef97f827a0f0c10b4f335b0498b2f3c4c,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_17.jpg,cucumber,train,0d8dcbbd888e64fb62b55cf60abcb0a40dc70ed6e9a1f227543dd9ee98cff59c,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_18.jpg,cucumber,train,09b84da5cb7b996c5e632a06ce3b9e9e032c0766be0e7f6783ff92af73a4e21b,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_19.jpg,cucumber,train,3d3b3ebd13a82be302c761ab2bcd1c3d37c43042b7ec12f1f17bca981bded847,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_2.jpg,cucumber,train,e7fc41483574227155767d4eb8b5339ee096ed64ad894f5b56c7ac2473233316,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_20.jpg,cucumber,train,4fb53c6b57760c2e9320bbf43feb3e441c99d7d586d7ea61470a84550009a977,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_21.jpg,cucumber,train,d2df55e15c44cec74b32343a75d09ea169b72e6f5d88d40dcafadcd097c347dc,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_22.jpg,cucumber,train,c480abd20f0b130bf4062e5a4b1f5fbb889030d4e29d75ccadeab3f6006aa8f4,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_24.jpg,cucumber,train,26a5aba0af7f3595bd3e58433986e87b4fca483cea4cb05244d410d8f97afbbe,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_26.jpg,cucumber,train,49c099f6eda15253830e2ea07256027d1b4b918fe58be7776741fc8db8200e44,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_28.jpg,cucumber,train,603f7878da1787d0daf0073e099e60ad8eeb5943acca229c35d9f952f5c8dcda,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_29.jpg,cucumber,train,980f35b8338497738137e1c2a1d7f6de755ec0fe3b831e9e8904d83a47088a43,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_30.jpg,cucumber,train,dc625246d921a10add4170930536f7e0167ff9bf072010ae8e330eb718dd187f,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_31.jpg,cucumber,train,6d8bdb4aa5730128ed3ba07c6620aaeae6fde53b1faf120311a6273dcbec0ea4,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_34.jpg,cucumber,train,fc25a610ce106ca6b8b9dba87f4aca38faf8ff7821052e44615ced1641125b0b,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_37.jpg,cucumber,train,4ab78af38d93e2dfe375a6c4f089e51b56d141728bfeaa29523c0065298f86e5,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_38.png,cucumber,train,4245ffee1ca2c8b17106749aa90f1bfd50d2357141c933d800b9c40c069c5e39,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_39.jpg,cucumber,train,2ec0f364fc4f01338aa8b1abb605da96df9ac562245b71bb740260d55ae7b11a,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_40.jpg,cucumber,train,0e69dd3129d846816466cf3326327f41b35c5d67745e9a77cbb50b6fe8c315e1,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_42.png,cucumber,train,2c0ed1f483528429aa7e2fc007d991af282879ad7ea2659e1142a2f4cddd46cf,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_43.jpg,cucumber,train,60dfaa860180bb754bcf23bcb590bc7a6c896ffd106451eed177deef078975a3,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_44.jpg,cucumber,train,9bfb189632756c686304471df79caf3bf963da05b70de972b62b93d0fbc29aaf,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_45.jpg,cucumber,train,d02acd28df0c566236291d5b3c36468511e32d322194e978a7b5ee7bc3faef9a,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_46.jpg,cucumber,train,7be2a86513abbde090f16e4566d406972f67e5cd654ac282efd7580c372f04a3,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_47.jpg,cucumber,train,c265efcc5738c8a2659c0af9f38a700b96f70f10feb6743925a3b120260ca885,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_49.JPG,cucumber,train,71a5147ec177c92877abb320d888c1b97a10f6b4ee9be5ea7be62ac4fe99f538,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_50.JPG,cucumber,train,4cdf12f1b9e86b7ea6c1997b75e33855358c15c8104abafeb29573eb74e6aa6f,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_54.png,cucumber,train,07e31e70bee3530c3383835e98559dba5cb7ca3e79f4ab8ea6d1479db24aeb7c,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_55.png,cucumber,train,1b69e988503730de92b6349117bd40ea0d4c3ef3e03abe29b45f3df323caea49,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_56.jpg,cucumber,train,614dc2983c53f679f74c886ea321bb54b924363f5c97fdab21dc9e711e0831b3,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_58.jpg,cucumber,train,361a435c8cb5d64631aed162c1ee80bed1adf6e21f5c5194b8b460964fff9fd2,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_59.png,cucumber,train,7b42fe3831f7a9abbc9f20a175cde9d5848d66166f5d70426d3564ec843c8804,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_6.jpg,cucumber,train,66b85df5023f56d0d325bcc9c99a1aace2a36f173eb609f58551c765446cf577,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_61.jpg,cucumber,train,445b2cf4614db5f821322303ed1a051b0964c43763d7a4fbccaab0d7319b42bd,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_63.jpg,cucumber,train,b0a90380d5badbc730496e9fe11acca8e8dab9d99e7c39a10c7b2d0243d60471,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_64.jpg,cucumber,train,189b02edfb91f34e2a093dda4e25d1195692aadb760a1c4af6440722b8f62f40,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_69.jpg,cucumber,train,601559eb3af93f59a16e0f9b144b1fd6ae366967e2183a532142de3c32b82e4d,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_7.jpg,cucumber,train,f5623c41e60df49905598e0152a0b5998e76561d6d39e1c4709466b031b20f70,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_71.jpg,cucumber,train,6d28df01172a0d7bf866da83f7c3d6b6b2c423384424f137588e65b2c5d6f036,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_73.jpg,cucumber,train,0c53b1fdd0a9734670b9d29d0dd79116f155c8be64594b9db7887b97fedb3e70,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_74.jpg,cucumber,train,8dfac01d734ef770d00de2b996fcefb12f3e06970923fa44bad01c0a4632ac10,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_75.jpg,cucumber,train,75417cd078e4fd3b0603913ecf21c1df2e25b965f8ae4836d429d1da3c0b0834,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_77.jpg,cucumber,train,958e116da5a277f49511a5e23b6ed1832dd023ab351125405a87b7707d40bd20,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_78.jpg,cucumber,train,4a459c80142c3b824aab66a1f8e832a758644b9f71cb5e17b4d30a697eb09a18,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_79.jpg,cucumber,train,63701a76ecad52b96b8e1e4f970de4302ff1ac2175697207f750b54f04993cb9,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_80.jpeg,cucumber,train,8e719a5acd0587e8f9576176ac405850fe7f3ecfa75520ab4ac961236e33dc07,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_81.jpg,cucumber,train,1d00a69c0943fabf873901467075f2034da148a3ec954e881542426e1691b9af,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_83.jpg,cucumber,train,d1178f6125b1b871074e319b56d421e7120ebcd8ba2ce784ea228e25c4cbd6b3,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_84.jpg,cucumber,train,08b8dff9699c27549308f38943d18e4722ba7d539c13f4c8e68e3c7c684d1fae,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_85.jpg,cucumber,train,0517f33a918c09614d5ee7be3707ff4c12f7d4af3834ca0eba691d86e72cb1ec,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_86.jpg,cucumber,train,3b86de874e345398b4d855c2e6f55fb63e9d4276def8c1d8deda0c4ba1ff66e9,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_89.jpg,cucumber,train,cb58c27b7f6ba7d098dd47777a91a48d87025830d1e0e5e486e38464327ad299,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_90.jpg,cucumber,train,48277a42761a2caa13de0576b71fd62477e4b17e3ae3845e359d02cfa90cc4cb,train,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_91.jpeg,cucumber,train,5d62e6c13e7aa99a1c5e49ac2607f4ce3798eeb15f9977c78a6c71c91982ab51,train,4
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_1.jpg,mango,train,3690e990fa728fc4ba5c9cb8378a153335716ec7487681b83b02a1a92df3fe5d,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_10.jpg,mango,train,1d377252c431c50f6a86a54425a5b07b90005782f610105d168ff5820f1f18c3,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_11.png,mango,train,990f65f79e0d83d0c3ba2346965904029f2a5e0212f347ecd40fc0b598168067,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_12.jpg,mango,train,3b4351fdf4bf3f0271e943e710918e776887895bf654fa5ed1e33bd9aec2ce04,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_15.jpg,mango,train,f81ef0be99ecf3c3716f3c29e92ab6fd4fda6366537665f7db33ee0483bc5c4c,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_17.JPG,mango,train,3cd14bcba0e683b338ba1d9a73ea0cd5be76b2dd19385719b95fa20e98ddc531,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_18.jpg,mango,train,9128f055e2dff302e46e66a69260d90985ff5e498385d4b80928cb60a7d374d9,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_19.jpg,mango,train,d20c9e214d0807bcdaef998d2bc60c62f538e966954ece284c321069d8d30987,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_2.jpg,mango,train,0aa7545af704991836496a2b0b7728221b2080c0714a5f3ba985148c35373482,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_21.jpg,mango,train,7a3e9dfa5d5629b5967e5140d0383392b874afae4fc5359361ae929bbd880aa6,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_25.jpg,mango,train,db13ec225de21cbce9a708a995926b053c5d2e699ba6c73b52175d499fb7e015,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_27.jpg,mango,train,5fdb0564a65a4120eeeb88c1be97fa866ba462267cc296536f87d578dd26b557,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_28.jpg,mango,train,f02d4484d64948389d358a318ae76eba97f9b1a70314a387d25053707db2b428,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_29.png,mango,train,e26e76b3c6b60143f3511e2ed3281b495fc51865ac67606719bea489be41cc8e,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_3.jpg,mango,train,9b3cb8ed06ac48355018cc39b69921a118794daff43098e8ac4f1dbc4646a3cd,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_30.jpg,mango,train,6abe571e40014a0cc0ec6739a22331c2a22c498fd5bfbb54efe2aec4436572c7,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_31.jpg,mango,train,0556ac22159b323921949ce51b16088ee34169c66117b7ee45292f1fe2547ab7,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_32.jpg,mango,train,a525913f93404586138f3fb1fd474ddbeae41662389b49033af7683d1570f274,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_33.jpg,mango,train,501cfe6169d8b2dedbfb74283ce9b0dcc73cc830203ca6fa5a2f7287feb066de,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_35.jpg,mango,train,d2cf21f26a9f9b908db757c35056d4e31a8faf3386c55c32172821f662e8da42,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_37.jpg,mango,train,3110ac25fc3ca16d7e3b4a155b89d68066501e9a7013fe00c4eef0990fa44c29,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_38.jpg,mango,train,322ddeed45303bd3fa40ddccb5679d93af9cb2c59355bfbc68bf6d0f19c8ff72,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_39.jpg,mango,train,339e32459630403228a7a75d2b21b8ae597a4f25b91c15d92d0ec3bdd273198f,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_4.jpg,mango,train,c55fb9b4b47c8d64838625068ddd6d6ec546212edd1c4c405bcec0f65d945179,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_41.jpg,mango,train,5ed69f7116aa3a194ef48bdcf233d652206edc633544d3e68c40aa7bad8f5363,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_42.jpg,mango,train,5ecfd6530b3e8b1e67abb24954e502895a66c11fece5e424886ad5170c87ad0c,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_43.jpg,mango,train,7789f22b32762fe8572998397818328e20c9d73898a5c866a4f11cdb0f7f6f80,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_44.jpg,mango,train,a636128e8c90cae0cd28861b9f4a68eceaa1f06ce6316eb8065b66eb52a87d0a,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_45.jpg,mango,train,98e0db991757a412721b126ef6ca1012bfe36830b916799501a11b43fb5df659,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_47.jpg,mango,train,4d1b28ed035b150de5faafee73bfbe97051c85173c593f0d73177ac5deaaa1f3,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_49.jpg,mango,train,21fc6788d28b3d3d689b6d9e08770a0682a00ba80d824c60f0ea8aa5ba5dafc0,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_5.jpg,mango,train,49044fa069c7c9ecb59d4db8868f2ae46e6cfd7e58d1aa4f474a17675c095ccc,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_50.jpg,mango,train,d24eb0f7dfe5b38f9beca7e7bb5669a64f2ac700f7be296a43a72938aa86ab45,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_51.png,mango,train,2671fb2ab12d72aec0f42b9de0d33b0dd023dda6e6e2acf58683b71aa023e3cd,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_53.jpg,mango,train,1a41570947cbda154171cd00569ccad49cb99f81b3c21845060fd83613fe4d2d,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_54.jpg,mango,train,6b9ced2646e3e6fc3c08a45c721da90c702cf0e625f8310f883501fd5563d971,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_56.png,mango,train,0b53c3e14a91c64689c4173e67517db5664ed6192968908aa9ae03c223812b37,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_63.jpg,mango,train,d1d4e0c53d2c214165f3ce1cf55b01aef9234517736865ace4c16f1c79cfcd18,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_66.jpg,mango,train,05745d0735c0f497491d978262a824ca74a00569bddc03e008acb3232ca0b8b8,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_67.jpg,mango,train,9f1463babad53b39d56a6f2dfad440da5891e1252bd0593ee65a916e061d7fcb,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_69.jpg,mango,train,a31b0c4e09c5aa96e8d97fbb5d2dc3485003e090068ae1db7cc0e6dcf793d7e1,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_7.jpg,mango,train,2e5f7da712a3a68b084050d64e8544b2a8fc0fe315a109c70e300ef3fbe05f2a,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_71.jpg,mango,train,0cba87a74cce482545dd6dbb9701eccb6ab63b9e984742eaa3fc08260e60ccdb,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_73.jpg,mango,train,e744a9b5d49241aee8d393d3f1cbc4be076f8071287bb5515d9d0c2014006c33,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_75.jpg,mango,train,11e5cd65b80b14b10de29ced0baefd31ff3afc990a66813fb1da68a0ad4f2bcc,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_77.jpg,mango,train,feffcf1f0505c48d8aea08f7c3875083b99c8bd552a708fee9ad1b3b52bb25ba,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_79.png,mango,train,cb460eab0af392479e94edc3204caf7a8b70541138b03e6209da72e6c46e66ea,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_81.jpg,mango,train,4f1c629a3677806dcbbf0ca6b8255f8baebdfbf471ffaca3ad6829ba66734414,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_83.jpg,mango,train,fe267a25d5d33dff3a0d39c6ec62c0f55f4bffae57147159db0d0167fdc91889,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_86.jpg,mango,train,cd0119cb3a03d13a75622f98225434b98db30884748db3e1ac1d4fc1a552024e,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_87.jpg,mango,train,0f9f645c4c5db54b18adae06f4988f952e18484e3ff851dd7dae9349c82e46fc,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_9.jpg,mango,train,e72a64b68df179a8f445467b2d577d0609f199aad746b522c55430817119e511,train,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_90.png,mango,train,38d70a0ab12f24610577a63ba2a2d870bbb60cc8809a0c63f2781c48735176cb,train,5
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_100.jpg,orange,train,509c2868cc269919b3758dd90046920fc7090e69f12c82a7ddaa2824830fdab0,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_13.jpg,orange,train,5c840ae88885d93ab371edad40240f79e7077ad6df9112037de97f464a01c49e,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_14.jpg,orange,train,004168737d5e96b36af1fac53cf33a1ce592670a64851dd933c7411d5dd466b2,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_15.jpg,orange,train,f815b101e4ea584eaf536ef82c47a6a55eac3451789d67b57577cf6f66603ad3,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_16.jpg,orange,train,6ec1e164547f101844d3b083dd6327be67ce2becd72e6581a9eae702706e1dbd,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_17.JPG,orange,train,a02cc6ae4a5da94c1d6a3a8ce006b351fa8d8d3c6eaba09857ffc16491b5c4cf,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_18.jpg,orange,train,51b2d7b4edc1c815a5d1d4c5fa42743e54ae00ca47b2cfd289b25adab43cd9a3,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_2.jpg,orange,train,aa1491d9b7bf22725fc2f4412156db6f57b8ceaa1c0fb856eedf4afdfea820b5,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_20.jpg,orange,train,481c70da751261ee2048c8d8716bb141b28af63b5b4543e04bbc75d65dd5d9d9,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_21.jpg,orange,train,bcc52406f486f81d13c085044fd93c32655d4a006d1f8e248936ca6a3aa54c60,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_23.jpg,orange,train,19aeda312c013b82c6b2404668c89044728afa13fe31daf6046848b90a00f33f,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_24.jpg,orange,train,c3bdbd8526338c0cbd7a1c38c4ae00fa67413398d279749a7610f5c40ac68a34,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_27.jpg,orange,train,66d150754933b2f7fdd456c14203813021bdef3804a523c2b4884a88bb57071c,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_28.jpg,orange,train,ab9136398e5bb122f6b56837204f37b88fa3db2f761add955805db4c31f8d076,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_29.jpg,orange,train,2a22df42ebf1898f5acb4fd2d63c388109a0bcc4188681b01a8a728b070d2e4d,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_30.jpg,orange,train,624b815424687228ad8b7f3f467ddea3ec3b70ade33a513571d468f3021600ef,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_32.jpg,orange,train,2654a6736ccc0df5bc90302e31117027eab12a3ca36b21ef0fabbf4d5df65a42,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_36.jpg,orange,train,058be865727c681cf257e75966af9549071a377b46fadc0340b56d8a11e61315,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_37.jpg,orange,train,df2034754e3d89700f88e01923ddf924247b3352450294727bf4b7b72f2351ea,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_38.jpg,orange,train,b34160bbf258892906510739cd997f25475c27b7b630a80dc288c404e1fd9419,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_40.jpg,orange,train,433b2367388fed9677c9759730991777371627393f9ecd24127000d5e330a3b7,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_42.png,orange,train,b4fd602e895902f6fe09396c4b9de5275f4b74f87485628e72b135a2d5c34c9f,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_44.jpg,orange,train,7790bb1117ba8f890b8200731f7bd92381684cc362291a1743c5a55c46267aa0,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_45.jpg,orange,train,b74aaf795d4d9b47213621793b43becd7103261f7c26dff101a5a376a21fb727,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_46.jpg,orange,train,0518d8dc80ed84ec7d59ad2b1c23b52cbf978cbaf18a5ee387e246970e67291f,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_5.jpg,orange,train,7571d26de169a8bbdbf72356f1362ed7305a43648f71af69d1d79dadb39bda2f,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_51.jpg,orange,train,fe9359e3d3ebd087f81da89da2d827497b81477f905ff9ca55f625ffcd0d3b23,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_52.jpg,orange,train,761571e4d6e061758091dc76323f2fbb2a5549ecb6671c65995d60548a7f8bf8,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_55.jpg,orange,train,abf9ffed07430f1a7d49532c3719c5211ac15e1772db72a108020a03e4b0959a,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_56.jpg,orange,train,95d1d9d456c096b49b9362070db7432d4331ef72d57191dd3b1fd1056231b8ef,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_6.jpg,orange,train,564d93a6a12d7a8549dba2962d4c2e52da7a4632104611fa7bd255bea6a3c817,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_63.jpg,orange,train,7a96132d71f5f8bc72711c0b93e050ffa153518f4b5bb76c252450ceee3c6ee4,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_65.jpg,orange,train,3dcb673a0801ce3176de41afbecddfa450da6ec63399b2e10f6b74f971d1615c,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_67.jpg,orange,train,444323bd9cacb9fb988a102fee79080ae8f35ea2fc1254c426ffea8e7534408d,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_7.jpg,orange,train,90790fab4255c41ab8b4e0eb580d6da827a97d80aef6a2b770f9fc5a5d1080cd,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_70.jpg,orange,train,52ae540a6ae5091f9d11ed66b2720c7b73e82b80bb796ba153dabd9e474ecc1b,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_72.jpg,orange,train,d8de7bc50660c4d0b4992bca86c8e21d009c297d5ea1710b30e8e8b2c832347a,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_73.jpg,orange,train,23364ab5c2501286377de8b42d9f4463e905d3e16669933a266647ad12f55f39,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_74.jpg,orange,train,b05251e65d12d511f8454653c94289ece6651e702df9aa3cc58018f20a2fcf05,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_76.jpg,orange,train,62d71cad99ea6dfba6693214f2eb935f6199ddc2ba9b460d5650aa3e643c4d5e,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_84.png,orange,train,9f5405da8c9eb88ade5c3d5d35950667ff6562e07e6a46153590b0e319e93cce,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_85.jpg,orange,train,4e4cc27785300c3f5451a34f21b53e58b89eb5f2833bf9aa8b7238c87f8822e7,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_88.jpg,orange,train,a25b184fbec0738fbc8e2324a396f370bcb97fbbe01885b5cffdbf1b0de0618d,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_90.jpg,orange,train,0354d087a965be5935ab80cafd3bb9750b1d356883b6ba5d0c1042cca94e0d67,train,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_95.jpg,orange,train,7ac56d7673bb9dfc05503fa7a855443ffcf37cf486d81a3c396205b3205087d0,train,6
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_1.jpg,potato,train,f4b277367057eb6063fe2487fb4a7152484f9800d1935ff67e9e5a98a2b1934c,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_10.jpg,potato,train,6102a4e673189ca299b037402c0185fbb48795e79eda7b0b365a0b1ecd2c78c5,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_100.jpg,potato,train,a30041310351d13e977df5a7cac2175d09726ba5ed5b926e785eeadfc42e3809,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_11.jpg,potato,train,cf1c741beb8d85e5988b73d1ad694033e3614b9d93db185147eb6633cd068cd4,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_12.jpg,potato,train,6ecd49e65b44741febe6826dcdbd87ee585cc769fd904d1113b48eb2f49cdd9c,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_13.jpg,potato,train,aff253a9debf78ccf42486f4cbe4a391bff85a08b40fe112cc72f5aceaf5458a,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_14.jpg,potato,train,97b4f8505f29f6672b6f2dd4582cd9bea3482e7c6dee7d20391059d91f859d6e,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_15.jpg,potato,train,a3312d6a058ec77c0df21f096d716d5234a68f23cbb71a74c82de4241e9b461b,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_16.jpg,potato,train,43c9385942f9f4a5eab941ab7a3f22fc2f087024c4e047ea945a1652867db6d9,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_20.jpg,potato,train,de36397bf6c2455b8b052c81008f4337b90f77fe8b0c4583fde8b5ab96745be2,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_22.png,potato,train,b6d6d08faa37e3156ff866043389e81ffcb70602dc032da7c5b98e62b788b291,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_29.jpg,potato,train,884919f0092d0b3e6253ac44752aee9288fc91fc25566da262a4963a1cc53208,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_3.jpg,potato,train,10cbfc862b4a438d8a40f9b165c93cf65eafd85b72816470a552a7d6a5899df5,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_30.jpeg,potato,train,81f45e6cc41aa2b8cfaf6c8a11cd7ab00ab4d477a5c76832e679df98db4fcdf6,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_32.jpg,potato,train,a5cbbd6fd4811fc0e705441a70bc0dfad6d40372adbac94bf510311b6a165a27,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_38.jpg,potato,train,d7195f9eb8a4947f1797a69f90b1767c42bdcc8642d25183cef6da843b560ed1,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_46.png,potato,train,616578cb4e568bcd4806f9916187c3fed05e8ff1561eac78d5d0d14e68d7b70b,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_47.jpg,potato,train,218ee10f07581eac1d343de6bcb1ecfbd014b9da643978a51a18e79754ca6345,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_48.jpg,potato,train,40ff6b1cdc6a7e0e30934f0dde0945b6b28ac0fae6a23558355e3048883b5ca2,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_49.jpg,potato,train,b12d75fb6ceec623decf67078ecf96e4f7bb135a12142005b0360a57961864b2,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_50.jpg,potato,train,20d879aa061cc5983f46eaa388b7fabf6f2caa40626ca27fafa871774791afd1,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_51.jpg,potato,train,07d5bc548e4e8fa79089e97e3a32481577f1d6bb5cf13113aadbad7d691a56ab,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_52.jpg,potato,train,2671b3e8804beb6585f5351553e4718d12c0ebd7b2efa28c398e4b2923b71d26,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_53.jpg,potato,train,5f113790f0fdd5cfdf14f8854b3f6b70b91372fc68aebeb8610cb0594aa68fca,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_54.jpg,potato,train,2a9d18e65d6a1f28fb23f827904c3aade6f4741fcd5486494389e69504999efe,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_57.jpg,potato,train,7c2f21175f7733b7666ff990aec583a19863c6597db52c4abf89f7f36fadf070,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_58.jpg,potato,train,ebb46c738bbbed10a59f0b023182928e9f40f323fde8701f54a377a04b3d36da,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_60.jpg,potato,train,e69d0d0683a20e17a3e7e3aa7862d144bc4fa8be13f07dbc4ac2d5ce43d7fbd0,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_61.jpg,potato,train,a2aae55e4d8ac5c5a3f3117573fa962200f3a6c3619c6b8bf63bea226efe2399,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_62.jpg,potato,train,8d84ebe2da57fab56d7b128fafae5712b7561575bea79a23ae3f1a30c4d4283b,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_63.jpg,potato,train,fd6cdc03c3bd2093e409aa3abc3d5c24232fcb261a6e25cc8cc8c063b5d4f1d2,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_64.jpg,potato,train,f0d7016b3bbb2a34445f4796413f5bcc6931d2d74c411976572016ed6a652009,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_65.png,potato,train,7364cfe65282e65da3e9cbc4225b5f86a5822c27c9f642a1ff9c42b8108f649f,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_66.jpg,potato,train,a88543542964d22375b58bdc41aa4f65e33e3ae5d938175fe3ada6e3b84eb551,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_67.jpg,potato,train,192f452716f20c9bea51774696263f196fec322b43ffe32dfdd9512094339b78,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_7.jpg,potato,train,a5ed6ce186b7eb587c94430e8779b151da0b64200979672ca114c33d781a2a01,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_71.jpg,potato,train,4a028e61c33a4d09d64c44ed5e72485f57e4e18ead2eb819605626d55960ea12,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_72.jpg,potato,train,b30e3933d7905b8343e375992f0a3f79a507304c53cfe13380a6e00b5758d70f,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_73.jpg,potato,train,0f9391aa0dd59fc11759007893e6eea72abfb435e27c9a9db335f4f73e202636,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_74.jpg,potato,train,6323103833d02bcd08adf242f56c26a10cb6f5975f1874f3edf9189e1b967d66,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_77.jpg,potato,train,1340712b5b30df38f1d5b6bcba98cc0d8aa7f990239d1cde43d48e93c7429c71,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_78.jpg,potato,train,4a217d51d84cc0cecc104f2e05ab54af334af19c3688550c22f2b6ca2413b215,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_79.jpg,potato,train,dad73a996be8d6fea2cf0e6743afc48a5a75adaf51b27429e15c38f04678734a,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_8.jpg,potato,train,72bd68e4ec88b9459c175606387a76da8740c47090a1a47f68131cb9538f4e0d,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_80.png,potato,train,550e0c0dac88c3470b9d1faf861d39ffa403e193ebd2f3741b1e2ba744a7d079,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_81.jpg,potato,train,ee9790d89f52e61bdfc919bf1a1a1fc635a0bb7092585cfbbfe55b7b4f29a35a,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_84.png,potato,train,7c6d317e4a82a7f978e2be8069d0d20ea15c49d6dec33284e07c2367b9586df2,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_85.jpg,potato,train,4dbb790c214c9a6104ed8ab01af8a435df8effcf0543f3bce952d0541181b18d,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_86.jpg,potato,train,0b234699ea5234b2b89177694875f142d832a4cfd101435eb57a548bfa9d1481,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_89.jpg,potato,train,7ce9f8286055a220a4a608cbe91f45ce3fbe746820d3fb2261d752108143e112,train,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_91.jpg,potato,train,f501e4b16371e0ca8e6636b04b6a9ce85c10a3cc8a20a34fd65195e4ad3a0002,train,7
+C:\Users\BINH AN\Downloads\archive\validation\potato\Image_2.jpg,potato,validation,cba6222e736010c7bf35005e8eaadc8e8c90cc4eb51cb1d566fff79ad59f7a53,train,7
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_10.jpg,tomato,train,9244696bef546171c08bc42ad3c36554410d6ff3b2683b7347eec8ea8f0dd0b1,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_12.jpg,tomato,train,311e9628207cc74c9fd15993b99d4b6e42f1f9f066cce3b36d0c39c57057349f,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_13.jpg,tomato,train,c4c1155d5c3ac5a40e5f1841d1d1c9482b3a98e8b7bbb89a266c42e4d2058cc7,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_14.jpg,tomato,train,e62f7d381b6b96a0fa65a73841963b1c98d1eeebe55902184ed267a2701cb298,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_15.jpg,tomato,train,62c6e3935ad2d30c6cc05fe0955dfb5d23fc0b64480f69f5bf0ceadd176dcb15,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_16.jpg,tomato,train,d474f825ea7fd7a1234fb3d6a572e56bee4fdb1edb427e2d7dc214f8ff5e3209,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_17.jpg,tomato,train,cc125dfc13c86b2c038a36fa9cbe12bc43d02f69280a3139e5ea28bbf88132f8,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_18.jpg,tomato,train,9bdf418013fac39504d1bb0a896f812f6d79531da745d27f266d7eb1efcc0afa,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_19.jpg,tomato,train,11a1f45316904b45208ae9c74dd426392ab139460bb863b093d7cef9244ccba7,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_21.jpg,tomato,train,5fc2436c9dfaa9e2ba1df4b869dcc46b134d9d88ad6c3a5adf7817c5e33b9989,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_22.jpg,tomato,train,8a007502c7460f1c94745f143a5e685a45a70ec9644548b2c76b635fb84c8844,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_23.jpg,tomato,train,713b418de2297e2c21add042e664ec0a9d82eea1fbffc7261c170f285b138176,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_25.jpg,tomato,train,5118ab922b5f99db491e6841c95c6cbbbb1e03911cfe4e64932dcfcd2170e062,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_28.jpg,tomato,train,853e33656af587d26e7594b41ed0a387eae1a1801dce22155cbc41358903f66a,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_29.jpg,tomato,train,ed2c1328ed54885c850151d450d4e67cd2826a10de00ea1b4b2217c6e132ea1f,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_3.jpg,tomato,train,8ae6b2a4c454704916df98f3064bec95b3592275a8281146a08021061afd3b54,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_30.jpg,tomato,train,3b0e91b41e58e88dc0247fa0e5882552188cce85c45def531fc4cf5fca6f832f,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_31.png,tomato,train,c75a0073fb6826d7331849bdeab056cee9564a27fb9dc0e1eb5b576569e76ce6,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_32.jpg,tomato,train,ba30cd99dca718a312fd4a814f421e3f98889ef924713c22a25a42b08bdf32f2,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_33.jpg,tomato,train,391c8d6ca3089e025b8897f86e3e177fef4206b71d6e5bcc88a6fa7ef23f86f8,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_34.jpg,tomato,train,1844c19c7f50d0989d209c3cb991f55d790d0de445559449817ec0ccb6cb82e8,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_35.jpeg,tomato,train,e2a54b79da6029d726d327a7b5c9e80af00b2f9af3915eb9d725c0dbeb56518b,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_37.jpg,tomato,train,722e1734552f2906a7217abb5156e6e138521d528e7f8a7da742652fbb567ed8,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_39.jpg,tomato,train,550f495c016abd44bc39f9621efb3bc5eeca05e73dc2900f9c29e48f0b24b347,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_4.jpg,tomato,train,06a36c68925aa1a6f13d2ab2668ca4d088b0668939fbeb0c7dc1e846deaf89cb,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_40.jpg,tomato,train,ea251399ff27e1fb737d6181fd3af34f8c7b2c14b233b1f5a458e2b1ab0c920c,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_41.jpg,tomato,train,0cd65d3bdd5c66e243732b3c477b316ea146fb1c891be8794a431d6de79dd7be,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_43.jpg,tomato,train,fc273a6cd92d01ea044953e8ca5321b451d3e64db4f7f4bef19c8b52833c1923,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_44.jpg,tomato,train,2d65fc02896b75a871e7f9dc588e2b6643b086a0db9da8d23f2b8d5d22a52d28,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_46.png,tomato,train,611e37fba1f3d5776b01c44dcb270b0a26b5c7e07e9dad47eeda9fe15e2c815a,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_47.jpg,tomato,train,dab1ff052ac96f82d417d1d204c330c112134e1e4eb1fb613f0bfd4368b8116c,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_48.png,tomato,train,4d4833e00891142a909cd940f1b4156d3226c412c93d7d15c664b1f664dfdd85,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_5.jpg,tomato,train,659a8deb9296d0efd58ce4576dc8ee99bcecac006d1e16f965dbae60de13bc9d,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_50.jpg,tomato,train,133f04a73874002d8d744691fba8bea9b109467c289fb9a964ee25d6bac8ce22,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_52.jpg,tomato,train,498b5ff3cf367247b6ae146dc7606a07bff499c8102238f3522ffb870b7a84f8,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_53.jpg,tomato,train,8f49203e0f25c419413939164ab384b0ddf8f3081b436aa9b258c7f7fac1608f,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_54.jpg,tomato,train,9854394f9e2eee24ed6cc3f6f56cf03850e12de0855c0e6c692251f2986f481a,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_55.jpg,tomato,train,100d21d313b56dbff594856151d05869ae55d27ad071b700b6b974518030568e,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_56.jpg,tomato,train,4f0e5b6e88a33fcce9032bdb92388f18efd376fa86f590f3ecb8377bae3ed63a,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_57.jpg,tomato,train,ed4899f5a2f0bf0f034b20e832f5f26c5725f0a7f0e1e00a64f39d65f5807263,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_58.jpg,tomato,train,d4d539c9634f29696d7a9539b373406e028a934548db9ef7b59feff74e2bf42b,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_59.jpg,tomato,train,b9d5cd6758650f4d81211f4cac53417f65b5261cbbe48c35221df4661211937d,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_60.jpg,tomato,train,e4faec93563b5a12f64520c0609a050d95c3f27d4ccc4f64e19c2ba572613b3c,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_61.jpg,tomato,train,3f35ffe6d49026f15dab2426c0fcef2eefff11d870258d2793ed785a6209db92,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_62.png,tomato,train,1280742c39920f00cf3c276cfaac5b3f1463598b0d4ea8680fd74005880af1fb,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_65.jpg,tomato,train,ccc0c53c7bfee6aa31e0ea5552df02b947a7bd3466b6986cc81e8b6c30bc68d1,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_7.jpg,tomato,train,651f1443339abd65b3c2f1e26a4adf89155d488f88baba2f1fb9405c0aa242db,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_70.jpg,tomato,train,d5f9d26ad7b9b2b423806dc1957e015aaa4f4fce42910e9b4b50daf5ed46eb18,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_71.jpg,tomato,train,456c8bac0b73502a0bceb583ab8944d1909b6fe24b14c2e9f46ec897e3822311,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_73.jpg,tomato,train,b79269eda99889f4abde41cc6d3235b67327f0a7771122dc9b2f4d434bc27afe,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_74.jpg,tomato,train,e155ac2a9e5d9178b849e89734fb9a0ec6054cd9a7949383c07cb97d92d23f13,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_77.jpg,tomato,train,0195aeccafdb4079498f87a720d6011f797ebf877ccad56b283f63b567a17db3,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_78.jpg,tomato,train,f86fb8620748f35b696c5ed9b05e5d0e385a6d6576af93a381671fe166a6720d,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_8.jpg,tomato,train,485952c83e1b4ffef11b12bc9ec3fbf3859f32f51a462075660cdf50f0248f2f,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_81.jpg,tomato,train,4187dcc1ddb40e454ea8442e2c6338b463a5da6934ab4ae2f54571890522861b,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_82.jpg,tomato,train,e0f7d6547a213687a5e314553695adf8fcdffca9bcf03e87fd34aa27f9258513,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_84.jpg,tomato,train,7449edea328b56a43c17aafc967469dbc287421177eed1f8660aa6dbaca9e387,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_89.jpg,tomato,train,a3fba7eb7d5ec832a15e4e53dfca79ae6bf1cb1875fa58f4f0e333ffb8840ae0,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_9.jpg,tomato,train,f0bf6a30c73136ba7c573bfb2cd5f5b9b2c6a7ba1503c3fc2518ca6eaa36acd8,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_90.jpg,tomato,train,a0d409a45c0d3a3733824d63488cc56df8ae6673e2b2250543a25563abd8c19b,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_96.jpg,tomato,train,863a76e4b17fec725e86b478ac4c83c8537be592ab48003697521749e75ba5f3,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_97.jpg,tomato,train,cce8eb1a4a53abcd6d749a85a6d27c017bfe2d2cc7f8e3a692240b5fde0c8cf8,train,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_98.jpg,tomato,train,97bf8a81fff0cf1b2e1e7459a48240fe868ec143848602b6abd51e2840a366ac,train,8
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_10.jpg,watermelon,train,c81fba7620421fc3293fe6d218d98ef76263cf44333a753eda7d57acc4810abb,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_13.jpg,watermelon,train,33a0763500f8903e89cd1ce9fe1ad3374131148a04b09fe9835e312b874f4aaf,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_16.jpg,watermelon,train,2032ab8c5ecd73fa09ffec399a8f1d513d48674fdb63e51d1da0f92cf00e2e48,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_17.jpg,watermelon,train,9feeaa7ccc26aeccd31eba01eae141e62395d6e3ffb105930f87961925ee38a6,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_18.jpg,watermelon,train,d85ba24f7ee5200590e4588c6de65e76db4561267168baf93855e6cb39242ff8,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_19.png,watermelon,train,3be158815717ac847fb3ec66c0c499a2ccdfaf8cd59d5275ed707630eb883b98,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_20.jpg,watermelon,train,6b7a2c1c669ca92c4d300ff9da76309234f9f6fa24cc06b58233386333e4d5be,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_21.jpg,watermelon,train,e62c95fc1ad703f6d9e18b4900a954713c4c1c6891839277e34a8003b473fcce,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_22.jpg,watermelon,train,07613b01315840cde54007acd26f306d75cfd325317ecf9dc229bfd534f971e5,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_23.jpg,watermelon,train,5568412c566d4fcca95e68b0746319aad423781fae601a869fa965acff14ad0a,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_24.jpg,watermelon,train,bd18c81159d25e6f29b4aba27fdadcf2ce4ae92dd279d98d44d1279ec066dc82,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_27.jpg,watermelon,train,bdf773ce40deb010943c618c2d4427223040c7ed4f99b77c01dab91d485df909,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_28.jpg,watermelon,train,cdd7da2feb584cf0250fd1b92f97c2b5d2fc1549af71910defeb6efd608388c3,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_3.jpg,watermelon,train,8993f3fc68ac78db8a8fabc4165a6ee89fcf54b37724b32e1cebd1bb46238136,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_30.jpg,watermelon,train,ab73cd74610fe47d36701de5b1e45da0b91116053dd751cd1be03054ce1286ec,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_31.JPG,watermelon,train,1df7df94ef18905ce623af6379b0d892556c9225715fe3507cd72701d84f1525,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_32.jpg,watermelon,train,9768f2c0c38540c17bb83258fc53f0ea6aa6b14d10c8c90c6810b927d9c6d651,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_36.jpg,watermelon,train,c0f16044eb2eb6f9cbb05e422850b8b114f7cf9fc9d825b84e6d85b92d751de5,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_37.jpg,watermelon,train,7fdb7b13743c983ea26cbd7cd9d5537fc076e8c02a60ab7be4cae78243afc368,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_39.jpg,watermelon,train,94465d4bc2634ac05939a039808f83db578e6dc6bd30d9dabac97c701001e40a,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_41.jpg,watermelon,train,c98524fe069717c2af709faea9799129dae637a8dcec8825bdc430a3f6923b6f,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_42.jpg,watermelon,train,83a14ca8e1af9d8ed4464cac80802fd68ba14cc0d3694fca1e6e2c0193556ceb,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_43.jpg,watermelon,train,337233e97a0ccea29eb28b7b762f856c45bfc996c021026807234aec810cbce8,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_44.jpg,watermelon,train,228498f4f1ebbd632a4803ad0eb1a7d6d6a24515ba575a68d12e51845ecd7c5d,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_46.jpg,watermelon,train,085a5082f1ad570421a3f0a870bda3cb6b1368d276482debb1c24ae1243ea5ad,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_47.jpg,watermelon,train,b084fc88ee9bc64cd17b36940ac88bccf9ede9ce3e7039f3b50f62beeb5b8b60,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_49.jpg,watermelon,train,2c87f68b841f985f3ebc18d4541f9cb027e94b2798003d314ecd679212260536,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_5.jpg,watermelon,train,b637fd575a1ebd3de383934f04f82e03097810c622de3eaa8091d2258462751e,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_50.jpg,watermelon,train,37dba840546f942add3eba11905565a84f7bbe6ac33111bd7a3c88f1cfbb3c51,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_51.jpg,watermelon,train,7f18999a02280c10ab7e293c4d1a50f94085dc3c0e4e7c318462b397ee417234,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_52.jpg,watermelon,train,66da9be8eec2c7d6d17f4ad49eece3f7393dedc5523bfa28fd55a92645ffc4c4,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_53.jpg,watermelon,train,e9128078a13028139125efab5b03f6a0a34992422511855a93fdbb05a380de06,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_55.jpg,watermelon,train,758affac6ae144f71474b49697a0423c492e8a8b1833a70434952c6a7d55f628,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_56.jpg,watermelon,train,cb177535714c976c8f0ff3c3ad3ebcfc9d2b095fe3ee354b7455f0eb5e40c45e,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_58.jpg,watermelon,train,3724e245bd6fd1bb13e3a8938fa469081765959c71510f80d5ea409f6ac76432,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_59.jpg,watermelon,train,b805dc746e897078caa1ce2da26fcb911f1ad47831baa2cf3ac1b8f9920097d9,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_6.jpg,watermelon,train,141e2fe14c780c0dc39590a7dd19c9e7226ba6865efa9c7f87c5cc361c1704fd,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_62.jpg,watermelon,train,0ad234bb7a7a5346eaa570ebe09391b7d7f52635470e3233d7433345ad52b2cc,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_65.jpg,watermelon,train,8fe34c8a4c5835967a817b4db090b97ddd20b409dc21f780dc5a845231ef91e1,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_66.jpg,watermelon,train,2e8a6b1811fb6635756f192cdc5bd5d6168914c5d40e994016b0c6c8e2c01315,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_67.jpg,watermelon,train,c6639102150e92c522e0df5277d298b749e44a37dea1c0169e9597c47f6930b6,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_69.jpg,watermelon,train,4cc88ac42e4be484b7d2ede1335548423ffc6c6244b862eb149b538daa9b9d75,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_7.jpg,watermelon,train,74a66637f59bd4e14e62e7d785d5bd74243f631ef08eae1357af9ce37831267a,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_78.jpg,watermelon,train,9bdcdeeb5347b27d8196c64c688d353f498131f27078b36cd47dcbd8fba631e4,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_8.jpg,watermelon,train,d0330d5e3c158b8373bf61e963abb27b9f877f80813e525c8afce7a2309ca8a7,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_81.jpg,watermelon,train,44fd8a7131004de91b1cff051cf1516660359308a87f57f40919a1748aa12d23,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_83.jpg,watermelon,train,aaf940ef3b43a9340e3cfe117e7d195b018c38ff622db818808721bae4c6f624,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_84.jpg,watermelon,train,1931453df48dd7d295b45ffe4a6242b54af29d91b747ffd150328a285c315c31,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_85.jpg,watermelon,train,5a0cf69e645990f07297e19050b648bc323114a4e938b1770f232026ac6c1141,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_86.jpg,watermelon,train,9b243550133b908fb536f05a8cee3056844b11568609cbccd5b442856d9c6114,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_88.jpg,watermelon,train,30cf9c54f6da7a2b0fdf22cc83dfa01a6afc14daa42db17ca5e1201d60f13019,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_89.png,watermelon,train,aa254da0a703ddb2b2968386b700bb976d0106fdc986dd74ac53deefb3848391,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_9.jpg,watermelon,train,c375f932bfb1a40104f1482354d319dfe942c18683094cfa1a4c7536da936529,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_90.jpg,watermelon,train,1aafeb5d3409ae9e6b724a133797c62c31df49489294c29534ed4e8424a0d437,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_92.jpg,watermelon,train,cd8b32e0eb5d4b259d9c2f2628ede825fc48c6908f5bd28097dc7248bfc4fc10,train,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_94.jpg,watermelon,train,9325dc0f17d422f2a6ee06f95db189d38b999984ca4635891fbd340d8a748284,train,9
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_16.jpg,apple,train,4e97419ff5f42de00c2773abb275dbaaa7b3bde1c19aa28acc3c6d93fd0b8a7e,validation,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_35.png,apple,train,697e7d061b9d310704758d7e21a1001b71a66004563b88985f4203a7f3eca422,validation,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_36.jpg,apple,train,af794b1a1cf28561b9a675cecab2fba9a0549b417cd1a29f30002eed101e2c1b,validation,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_38.jpg,apple,train,37c318b8ba4da9c6ea30fd30d2b7f6aa9e961c113e8f759d11e83f8672d05dce,validation,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_39.jpg,apple,train,98f362e2dd6a7bce219eeb6d7f219c757d78a158109cd9111ee522ed08d53cc9,validation,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_62.jpg,apple,train,347ab14f2aebb934f0f8180299a9801467e50ca64fe2c804056e9020399873da,validation,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_65.png,apple,train,25f1e6581b9970ae5db3f7894fe808a23a52a9c266e25f0423280273df1a3277,validation,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_67.jpg,apple,train,d62ffb3afb3f375d91ed9acd213e942db6c2729dd758e05cd0607a691c27dc0a,validation,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_83.png,apple,train,85ab179dfaca50a0452ade3513be17429280fe3012da232f3a32ab2958c7c75e,validation,0
+C:\Users\BINH AN\Downloads\archive\train\apple\Image_87.jpg,apple,train,99e8ec20f6687c524f810bd746dd77fb571e1abc1d1daa571f992ba7d2aeaa70,validation,0
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_21.JPG,banana,train,140846798f4d874713168a6f3d3bb2e02b0bcb29ed65b58b9ead43619997b8c9,validation,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_23.jpg,banana,train,2ab5eb7599e3fa0af08d4f3b5ea0b38d4c09875266504536555575bdd3d6efaf,validation,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_25.jpg,banana,train,fc3b0eab9865bdd9e2bf16567f917e0f3fbd8867de9372563865eb4065bf1fea,validation,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_45.jpg,banana,train,2ef8f485f3abd31cbcb68853f982a1df00fa46ccb99dabc4730f965d99f266f2,validation,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_46.jpg,banana,train,84828a7dc8d68c6a22c95ed2a3a0917faef92a5965d44c0fffd87562944b3fee,validation,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_5.jpg,banana,train,0c7097cc5725578201758d1a62668b43dbafe3e0f42e27b250e42c13218a9085,validation,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_6.jpg,banana,train,75321aa7051a32410987a7426e221a73bf572264559dc2f9e491eef61f903793,validation,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_65.png,banana,train,1f374263ac83c4a04bff527978a7aa7430d6f17ddc333075d9f94d7aaddace98,validation,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_68.jpg,banana,train,7f26af066cf36f2b97af07c9de0c3403f894ad58006650deccd69367f2c03da6,validation,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_8.jpg,banana,train,3d399864ad09f8ed3f23918fc2fe8d232fc9f3adea1e4c7fa6df644b8321cba2,validation,1
+C:\Users\BINH AN\Downloads\archive\train\banana\Image_84.jpg,banana,train,33ee9901a3b68a34981ab443b95b326916c3bb3b80763c41dd401c3e5be965bc,validation,1
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_1.jpg,bell pepper,train,e76b5b81314f0eaa76051509b5349cc4448dd2cd8fd5f95875082fc79d59719b,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_23.jpg,bell pepper,train,8d06a6abb0466b817aecc2c6fc59b64fa65453c8bdfb5ad3cdb0264b1b289c40,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_37.jpg,bell pepper,train,49beaf07d508ce9cea03d7c057c0d5167af25b2848c797a9d327cc352ea4e3f7,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_39.jpg,bell pepper,train,89321e1d2551d806033cd92e507d4f50985c7500d66067727771779c9daca3ed,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_50.jpg,bell pepper,train,3aef0fda1003da1977a26e500ed03da60abef00d682b7d3c96f35212b36df6af,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_64.jpg,bell pepper,train,564cde3439d6767845edf233f6100c63c9ce7e07ee91443076ca2298cebfff55,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_71.jpg,bell pepper,train,e48308abce178d8641a71883e471a389b1e946bf6baa87a4f96d34d53e97d39b,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_73.jpg,bell pepper,train,334809383c9efa14e705b6b01cc2998317c27c663febe07542d8769456b1609f,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_74.jpg,bell pepper,train,ff809234b0f7cbe8b41c06fd54c1b9959f034543d5603646867c15dd25470506,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_78.jpg,bell pepper,train,6c2e9731cf630364eafe99b19ad8eb9fc0de89de0a0cf15a1d95d0f034b53250,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_85.jpg,bell pepper,train,e00c27fb336de4888c0ed49ecbe46410bdd603aef3f9804a52cfcd71f77b7a4e,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_86.jpg,bell pepper,train,f15889e79d915b6b6e7d4c0a4813bab5037699aaecf1827d20fd2be89cd69840,validation,2
+C:\Users\BINH AN\Downloads\archive\train\bell pepper\Image_89.jpg,bell pepper,train,7e69ee9b80fc5478b1dc252bfa9fe334af447104dd94162f2208a08899147b2a,validation,2
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_20.jpg,carrot,train,31fbf31318cd0a5367e4c0d4483f8a228ae753d090e25506354dca80908a92c3,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_27.jpg,carrot,train,89aa29e9747408e869316fddc00dbfd2937bdfccbd560bcad43391d81b6a0364,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_3.jpg,carrot,train,6de57839201fa6669a21c1203a646d0a2d25f4094a027aa879e40a0591d1b852,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_31.jpg,carrot,train,7dc6c2b061772e04a6126fb839f332f771f4a6be39f50f0acaf29609fb4571a8,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_40.jpg,carrot,train,98d43c7f496fe7a8b572e89aeda1bf0674002d69a8d51f8bf930db73cdf2ea35,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_47.jpg,carrot,train,5e7d58f8f26a0a82eabc878e689064bb3f129d0590419d6e9a6447b40191a57c,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_5.jpg,carrot,train,6e5de44afaf3ef6fbfa1e15162d54a9b2f9a7fc1fadb0cfbcc97265a3fd2b166,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_55.jpg,carrot,train,c8cc56cb3bcbb759e4abd3e2a6f620e0d01154efa10bdb4ecae05c049a06a318,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_63.jpg,carrot,train,ae4b12fa3f6dede1719104258e595b2ac2a8bed8b4cb9a55d9b1083aaa41a6f4,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_64.jpg,carrot,train,196991a4addbb4e938be0a239b0461276ea78e6433402e072bfb6d96eff460be,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_72.jpg,carrot,train,ef71b294a52bdf79661d9b21c3eeba6cf273483de1abe4427071b0e5fa08d230,validation,3
+C:\Users\BINH AN\Downloads\archive\train\carrot\Image_86.jpg,carrot,train,1fcfca0823d9fcf2e0cacf52083ca7851056309d9cef59e13135ead72586f6c4,validation,3
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_11.jpg,cucumber,train,61d35a4f243d0e0731ef3f46d0c5aa429c12773b7794575645e708f44d500d8e,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_23.jpg,cucumber,train,889fb94f959258846270640a9fdb4858ee1b3ce41e5a9973502f98326687ff7a,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_25.jpg,cucumber,train,9a39d3b947472dcd933dc5ee0251f7c1ec32c64cec55116996434978824be65f,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_27.jpg,cucumber,train,62277d79543e4b69c0b757f994767a0c9a63da2dc20016b5ed5abb08e5fc6ff8,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_32.jpg,cucumber,train,57c08f12cfcaf9daf5faf11502a603ffeb26d2d18c06289bd26e6ec8ce61d184,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_33.jpg,cucumber,train,6a34458efc5e85528df20204b8d5d92396605f1fb2cbd16916d5cea95a16b7c2,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_52.jpg,cucumber,train,83d22eba83107344509a16d88887d47b7b699cc62fe91b688b957e5367b8fbbb,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_53.JPG,cucumber,train,41ae83cb438b46e777f851686875dae848bf5f0555a7d4c109e233eb2e726aab,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_66.jpg,cucumber,train,93ae390dbfbe96c1c0f89c87636184b82e5861c8e4b1f5bd1dd05707e203dca5,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_70.jpg,cucumber,train,2b6e414c09386c65c3b3caf1647a08a9bb3981ecb2ae8f565bd5a383339b7d67,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_76.JPG,cucumber,train,f300501f1842fa19440f3c26677d547b9b243ad75670b2c58b9fa0af888b9d92,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_82.png,cucumber,train,6f0b621a341d68a9d3fae99ab3ef0f6e6aba6c42d2e49e372534337e6343595f,validation,4
+C:\Users\BINH AN\Downloads\archive\train\cucumber\Image_9.jpg,cucumber,train,9fc8a7a60bf31b9005247b2e6147ee6d64f99a98fd493ea23e555fe400467b13,validation,4
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_16.jpg,mango,train,48297480973caf00bcfa6e3a7909520c795b965e4a17c3b644325d3766170dc2,validation,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_20.jpg,mango,train,9cc0cf9e276abb71ddd58ae670def296b28d2f4cb086c1c1f7b1ee0bae719850,validation,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_34.jpg,mango,train,5c90acf7594c3fffd3f31f87abe4c4aa5e061e740c70eceb65d03d6df12425c7,validation,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_46.jpg,mango,train,0b060d76cebbd6374fda84a98ae342bfc2962486954b2502905fbde72d3b282e,validation,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_48.jpg,mango,train,404029728e4b39c8182cf71347579a1c9fc52dedaffba5bbbaa8487bdefed515,validation,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_52.jpg,mango,train,4658e46a09c0a2a5254530e7bde9aad4ed3b61cf3a2270d609072d2060169afc,validation,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_55.JPG,mango,train,3c1ad7e36f9fa98c356932d1ed22837c440cc247bed50454cccb2faed62065a9,validation,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_59.jpg,mango,train,b762d8d4b68f4b9ccf7f91115fa5da4b2daa9cd017976c9945bfe10cd30d99ea,validation,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_62.jpg,mango,train,5c7d3672370a348fe91923f2a94018b91552705a2d5ead45f83051aeec88e609,validation,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_68.jpg,mango,train,f41fa87587f72c9db3e8b11c4ffd2cec3c29a8562096f5c96ffc056914799459,validation,5
+C:\Users\BINH AN\Downloads\archive\train\mango\Image_88.jpg,mango,train,3c29a6763d4f265f2c7fea7dbc31b5b1df1f39b301c6c50d9c8912190ccb2b3d,validation,5
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_10.jpg,orange,train,01319ba6e314b8b10b3f8e133c0aa02ca0727c14f6bbe88affc65de6e3b1be91,validation,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_11.jpg,orange,train,831df1c9afffa851b0e92aed717c11e33a45701bb984d2d688f026251e922b7a,validation,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_12.jpg,orange,train,c28d36fd280ef24500ed275ac9789ca43839a5c46915a78cfe2fac2019b1ee36,validation,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_22.jpg,orange,train,7427560e4747808cd62b2a877e4c5a7ca05162bc8b1ba5b747a7d02959acc4e0,validation,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_3.jpg,orange,train,d712d8951ea0def64735573993edcd34050f7cb2583014a61c672c7c0779abb2,validation,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_33.jpg,orange,train,89bfc9087d05093a3bd15244e1f8c63dec4a8fe2280313b2b597208052ec7091,validation,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_34.jpg,orange,train,6933effbe75e3098ab9142cbec8ecc748704222648da3ed3b534c8715279f4ae,validation,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_60.png,orange,train,ffcdfbe17c2f54bd1cb2ea61e01d40011fc376c0c80791519acbf0dd385e5cb6,validation,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_68.jpg,orange,train,c70d63e2786e4ba565c90cd2879d781c12ef203d3560ff3c185fc95418ab311d,validation,6
+C:\Users\BINH AN\Downloads\archive\train\orange\Image_8.jpeg,orange,train,344fe62c329c9ad6815996a4e5d7b5e7190cbe19fca5f5c4e2966aaabbc40bbc,validation,6
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_31.jpg,potato,train,904fa418c6be510ff162b2f2032bef03505f9a5fec81035d2dcbf3bad2eafe28,validation,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_4.jpg,potato,train,d9c695dfedfc86a3d91ee06f0b96e283829b3127f526f84e645378822eb9ef7a,validation,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_43.jpg,potato,train,f8b4e178ad5f341606e9f356a1533d6ad8a0c593cd116983ea7fa014bac5dca6,validation,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_44.jpg,potato,train,fe084f7b17929fe34da4255b0d1b31978146024c570529588e6fd2790347dd40,validation,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_45.jpg,potato,train,d29b1f51774037e6b2454000e21cf4ccd6027adc9bb033590433dafa2279f0b0,validation,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_5.JPG,potato,train,4c22c9b98cbaf7048354ce3a5aed63e8b7f30474b6df745b778a4aebeca3f581,validation,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_55.jpg,potato,train,3972ff46980befd89d7757a02701e06b2d8a6f6d6e12a48df48a9223c1da531f,validation,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_56.jpg,potato,train,619c31938a0274226d0f98ff489e09cfa42c25f09851f4ccd96c3950233397ee,validation,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_69.png,potato,train,8d94fa85e307bac84f6c045e81ffbdc9cdfc5bd1a9325bf825a21423cd4bf316,validation,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_88.jpeg,potato,train,7e2649c63cb73d9a40c6817e78b20b051b9092fff6b3aa783d9cfa1b863432e3,validation,7
+C:\Users\BINH AN\Downloads\archive\train\potato\Image_92.jpg,potato,train,53bb43a6c0bb047ed484b21b7d2a84a6bbc94087b4d33e3c0093b8dc7f3d3eca,validation,7
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_1.jpg,tomato,train,54efeae51dca536bdfdb70e8e10df27cc5f4f8933e8ced386f73789c4c927c6e,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_24.jpg,tomato,train,e6e139d04277512c3e080c50f7624003ad73b30caf1bd9c53d60b903524b4d45,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_27.jpg,tomato,train,155d1196168416b68ea09d118591030145726f8b0d0cf557120a5ec91ce2419b,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_42.png,tomato,train,ff34dd046bc7231489ae12a31d50e38474cfff508f557f3e2a9126495c13002b,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_45.jpg,tomato,train,3ddc2b3733c873177e14bc4cc0a7c4d2cc53386d85243c4c1529571d90d32622,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_51.jpg,tomato,train,b6df30380d8b594e9eba3d35e567f527490b2150c6958f61360097386abc669d,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_6.jpg,tomato,train,dc7f8a763765251f3018b0a99a82f0f4badf4cff2a53d1a1ec5d39f391d60bc2,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_66.jpg,tomato,train,5528cb399a7621ffc3b97420f0be51cf0ec2483adc76e9fd2f28d0d0018d529e,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_67.jpg,tomato,train,2c0932d8b80153fdf96f8f1d13e33124b8fde5b46b3a07a23277b4c691edf472,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_68.jpg,tomato,train,bc02517cff1ea48f2289a367c605eaf43c1d871141c24d580856900371c1a08f,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_75.jpeg,tomato,train,4b4c155387d6c45643875e760e515ae64e17e16a49d4f08988e836f1b5804ea3,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_86.jpg,tomato,train,d5363abe607c04a076f9422c9cf7b162dce7b2819487bdca073d82006d352fac,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_87.jpg,tomato,train,b3bdce03e639e70435eecc62004a22c6fb474899cc317907b1d774cfc7564198,validation,8
+C:\Users\BINH AN\Downloads\archive\train\tomato\Image_91.jpg,tomato,train,19a5fe869879b870b2cef1c13408859afca9b1f5b7c20bc532443933a456d279,validation,8
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_100.jpg,watermelon,train,38b0f4d2053924c1b5a974506077ea439ba21f7b9bd8b44c70b895e5ffe7ea80,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_14.jpeg,watermelon,train,50eae8f54920583ff9c4c0bcacd1582d4e20621438cdcbb201c34726f4d765fc,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_2.jpg,watermelon,train,c8811da1a190b10183bff78a2ea0f6e52dd84d009068c0984c6af70a2fdf1f10,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_25.jpg,watermelon,train,cd19458ed63b3928e32db2162282c83afcceaf40a326356d28b1079ed60cbef0,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_33.png,watermelon,train,699f9ce58e956e33d2f945ec55d82b431f90534ef05a22ee7242bdc855bc57d9,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_34.jpg,watermelon,train,67c8f0bf80e492646461f1ed9b02c4c0d91d36dff40ecb775e1e315e37aa6ea3,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_35.jpg,watermelon,train,7ac8e3e131141be72c90768515e00f427534858b72926d32f5148c532e13699a,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_45.jpg,watermelon,train,f685e87bb96a8bd4b784d4c735124409dc8ca1b5d3b33fffdc7f08d99bc8c9af,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_68.jpg,watermelon,train,a0e2c510ed456b9181bf66879218aed7e930ea745e0402e6141ad25ea75c7ec3,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_73.jpg,watermelon,train,6b7540996cf619ca9cc30ab1dec2423f98b28c48246e09ea9736ef11d72a92ab,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_79.jpg,watermelon,train,c7c9b1bd666647b875b074732e9c7d83f5ddc7efc900a0049f7b8be4055c8423,validation,9
+C:\Users\BINH AN\Downloads\archive\train\watermelon\Image_96.jpg,watermelon,train,6371934c9d1ce07e0a1f5c0c38ea6a97eedcb2c497f466bc75150701be6f4111,validation,9

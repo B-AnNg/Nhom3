@@ -1,0 +1,4 @@
+path,label,class_id,prediction,correct,confidence,top3
+C:\Users\LIEN\Documents\Codex\2026-12-07\d-hoc-may-machinelearning\work\kaggle_original\train\mango\Image_62.jpg,mango,5,orange,False,0.4400867350270438,"[{""label"": ""orange"", ""score"": 0.440087}, {""label"": ""carrot"", ""score"": 0.229418}, {""label"": ""watermelon"", ""score"": 0.169915}]"
+C:\Users\LIEN\Documents\Codex\2026-12-07\d-hoc-may-machinelearning\work\kaggle_original\train\mango\Image_68.jpg,mango,5,orange,False,0.9529806867540759,"[{""label"": ""orange"", ""score"": 0.952981}, {""label"": ""mango"", ""score"": 0.024479}, {""label"": ""potato"", ""score"": 0.018304}]"
+C:\Users\LIEN\Documents\Codex\2026-12-07\d-hoc-may-machinelearning\work\kaggle_original\train\tomato\Image_6.jpg,tomato,8,bell pepper,False,0.9297480396515142,"[{""label"": ""bell pepper"", ""score"": 0.929748}, {""label"": ""tomato"", ""score"": 0.068812}, {""label"": ""apple"", ""score"": 0.001324}]"

@@ -1,0 +1,2 @@
+model,family,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,val_f1_macro,cv_f1_macro,train_seconds,params,data_signature_sha256
+MobileNetV2,deep_learning,0.8974358974358975,0.9065323565323565,0.8949184149184151,0.896584283881451,0.9066299322709579,0.8974358974358975,0.8978219578241496,0.9735016835016836,,724.6396062999993,"{""pretrained"": ""ImageNet1K_V1"", ""head_epochs"": 10, ""finetune_epochs"": 5, ""batch_size"": 24, ""learning_rate"": 0.001}",5dbce7212e5be4fab3fa995d33ea8afbe8820e041b9f894818a63b946409ea2a

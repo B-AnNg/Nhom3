@@ -1,0 +1,7 @@
+{
+  "strategy": "Horizontal-Flip TTA + Validation Confidence Thresholding",
+  "selected_threshold": 0.7,
+  "val_f1_macro": 0.9406268945815224,
+  "test_accepted_samples": 92,
+  "test_total_samples": 117
+}

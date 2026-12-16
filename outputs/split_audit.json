@@ -1,0 +1,8 @@
+{
+  "images_mapped_by_sha256": 779,
+  "old_signature": "5dbce7212e5be4fab3fa995d33ea8afbe8820e041b9f894818a63b946409ea2a",
+  "new_signature": "c9ed5b938bd8d16ba90dc7922e35ddd39d1c96db06ad0353d294ad71ad20d07f",
+  "old_groups_crossing_splits": 4,
+  "images_in_old_crossing_groups": 9,
+  "new_groups_crossing_splits": 0
+}
